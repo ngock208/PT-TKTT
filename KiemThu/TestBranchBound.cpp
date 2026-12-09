@@ -8,8 +8,6 @@
 
 using namespace std;
 
-#include <functional>
-
 KetQua nhanhCan(int n, const vector<vector<int>>& d) {
 
     const ll INF = 1e15;
