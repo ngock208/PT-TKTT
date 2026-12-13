@@ -548,6 +548,5 @@ Không bắt buộc chạy lại toàn bộ thực nghiệm nếu mã nguồn v�
 - Giáo trình môn Phân tích và thiết kế thuật toán.
 - Tài liệu tra cứu C++: https://en.cppreference.com/
 - Tài liệu Chart.js: https://www.chartjs.org/docs/
-- ChatGPT (OpenAI): Công cụ hỗ trợ xây dựng chương trình kiểm thử, thực nghiệm, trực quan hóa kết quả và tài liệu hướng dẫn.
 
 Số liệu thực nghiệm được thu thập từ quá trình chạy chương trình trên máy của nhóm.
