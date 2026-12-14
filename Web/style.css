@@ -1,0 +1,204 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Tieu de */
+header {
+    background: #14253d;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 10px 0;
+}
+
+header p {
+    margin: 5px 0;
+    color: #cbd5e1;
+}
+
+/* Noi dung chinh */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+section, .the {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+/* Nut bam */
+button {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 16px;
+    margin: 5px 0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+
+/* Thong tin tong quan */
+.tong-quan {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.the {
+    border-top: 3px solid #2563eb;
+}
+
+.the p {
+    color: #64748b;
+    margin: 0;
+}
+
+.the h2 {
+    font-size: 32px;
+    color: #2563eb;
+    margin: 8px 0 0;
+}
+
+/* Bo loc */
+.bo-loc {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.bo-loc label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: white;
+    color: #1e293b;
+}
+
+select {
+    min-width: 180px;
+}
+
+/* Bieu do */
+.bieu-do {
+    position: relative;
+    height: 380px;
+    margin: 20px 0;
+}
+
+/* Bang thong ke */
+.bang {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    text-align: center;
+    white-space: nowrap;
+}
+
+th {
+    background: #14253d;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+tbody tr:hover {
+    background: #eff6ff;
+}
+
+td:first-child {
+    text-align: left;
+}
+
+/* Thong bao */
+#thongBao {
+    color: #16a34a;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+#ghiChu {
+    color: #475569;
+    font-size: 14px;
+}
+
+/* Chan trang */
+footer {
+    background: #14253d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Hien thi tren man hinh nho */
+@media (max-width: 600px) {
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .bieu-do {
+        height: 300px;
+    }
+
+    .bo-loc label, select {
+        width: 100%;
+    }
+}
