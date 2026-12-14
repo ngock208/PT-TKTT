@@ -269,24 +269,24 @@ Chương trình tự động chạy các bộ dữ liệu phù hợp, không yê
 
 ### 7.2. Phạm vi thực nghiệm
 
-Thực nghiệm sử dụng 15 mức kích thước:
+Thực nghiệm sử dụng 19 mức kích thước:
 
-```
-5, 6, 7, 8, 9, 10, 11, 12,
-14, 16, 50, 100, 200, 500, 1000
-```
+5, 6, 7, 8, 9, 10, 11, 12, 14, 16, 18, 20,
+50, 100, 200, 300, 500, 700 và 1000.
 
 | Giải thuật | Kích thước tối đa | Số mức |
 | --- | ---: | ---: |
 | Brute Force | 12 | 8 |
 | Held-Karp | 16 | 10 |
 | Branch and Bound | 12 | 8 |
-| Nearest Neighbor | 1000 | 15 |
-| 2-opt | 1000 | 15 |
+| Nearest Neighbor | 1000 | 19 |
+| 2-opt | 1000 | 19 |
 
-Nhánh cận được giới hạn thời gian khoảng 2 giây cho mỗi lần chạy.
+Nhánh cận được giới hạn thời gian khoảng 2 giây
+cho mỗi lần chạy.
 
-Các giới hạn được lựa chọn nhằm giảm thời gian thực nghiệm và tài nguyên bộ nhớ cần sử dụng.
+Các giới hạn được lựa chọn nhằm giảm thời gian
+thực nghiệm và tài nguyên bộ nhớ cần sử dụng.
 
 ### 7.3. Phương pháp đo đạc
 
@@ -295,18 +295,20 @@ Các giới hạn được lựa chọn nhằm giảm thời gian thực nghiệ
 - Hard BnB: mỗi bộ được chọn chạy lặp lại 5 lần bằng giải thuật nhánh cận.
 - Known và Invalid: chỉ phục vụ kiểm thử, không đưa vào thống kê hiệu năng.
 
-Số lượt chạy thực nghiệm theo cấu hình hiện tại:
+Số lượt chạy thực nghiệm:
 
 | Giải thuật | Random | Uniform | Hard BnB | Tổng lượt |
 | --- | ---: | ---: | ---: | ---: |
 | Brute Force | 40 | 40 | 0 | 80 |
 | Held-Karp | 50 | 50 | 0 | 100 |
 | Branch and Bound | 40 | 40 | 40 | 120 |
-| Nearest Neighbor | 75 | 75 | 0 | 150 |
-| 2-opt | 75 | 75 | 0 | 150 |
-| **Tổng cộng** | **280** | **280** | **40** | **600** |
+| Nearest Neighbor | 95 | 95 | 0 | 190 |
+| 2-opt | 95 | 95 | 0 | 190 |
+| **Tổng cộng** | **320** | **320** | **40** | **680** |
 
-Thời gian thực thi được đo bằng `chrono::steady_clock`, không bao gồm thời gian đọc file, kiểm tra kết quả sau khi chạy và xuất CSV.
+Thời gian thực thi được đo bằng chrono::steady_clock,
+không bao gồm thời gian đọc file, kiểm tra kết quả
+sau khi chạy và xuất CSV.
 
 ### 7.4. Phép toán cơ bản
 
@@ -377,13 +379,17 @@ Các giải thuật vượt giới hạn kích thước được bỏ qua.
 
 ### 8.3. Lưu trữ số liệu
 
-File `raw_results.csv` sẽ bị ghi đè khi chạy lại chương trình thực nghiệm.
+File raw_results.csv sẽ bị ghi đè khi chạy lại
+chương trình thực nghiệm.
 
-Để bảo toàn số liệu đã đo, sao chép file CSV chính thức vào:
+Để bảo toàn số liệu đã đo, sao chép file CSV
+chính thức vào:
 
-`Web/data/raw_results_off.csv`
+Web/data/raw_results_off.csv
 
-File này được sử dụng để trình diễn biểu đồ mà không cần chạy lại toàn bộ thực nghiệm.
+Bộ số liệu chính thức gồm 680 lượt đo trên
+19 mức kích thước, được sử dụng để trình diễn
+biểu đồ mà không cần chạy lại toàn bộ thực nghiệm.
 
 ## 9. Hướng dẫn sử dụng Web
 
