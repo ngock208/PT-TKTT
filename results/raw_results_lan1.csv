@@ -1,0 +1,701 @@
+algorithm,type,n,file,run,status,time_ms,operations,cost,optimal_cost,gap_percent
+Brute Force,random,5,tests/random/random_5_1.txt,1,SUCCESS,0.005900000,120,30826,30826,0.000000000
+Held-Karp,random,5,tests/random/random_5_1.txt,1,SUCCESS,0.020300000,56,30826,30826,0.000000000
+Branch and Bound,random,5,tests/random/random_5_1.txt,1,SUCCESS,0.019900000,320,30826,30826,0.000000000
+Nearest Neighbor,random,5,tests/random/random_5_1.txt,1,SUCCESS,0.002100000,10,35310,30826,14.546162331
+2-Opt,random,5,tests/random/random_5_1.txt,1,SUCCESS,0.003700000,10,30826,30826,0.000000000
+Brute Force,random,5,tests/random/random_5_2.txt,1,SUCCESS,0.003500000,120,27184,27184,0.000000000
+Held-Karp,random,5,tests/random/random_5_2.txt,1,SUCCESS,0.119400000,56,27184,27184,0.000000000
+Branch and Bound,random,5,tests/random/random_5_2.txt,1,SUCCESS,0.010000000,190,27184,27184,0.000000000
+Nearest Neighbor,random,5,tests/random/random_5_2.txt,1,SUCCESS,0.004100000,10,27184,27184,0.000000000
+2-Opt,random,5,tests/random/random_5_2.txt,1,SUCCESS,0.003900000,10,27184,27184,0.000000000
+Brute Force,random,5,tests/random/random_5_3.txt,1,SUCCESS,0.004300000,120,38822,38822,0.000000000
+Held-Karp,random,5,tests/random/random_5_3.txt,1,SUCCESS,0.014200000,56,38822,38822,0.000000000
+Branch and Bound,random,5,tests/random/random_5_3.txt,1,SUCCESS,0.010200000,260,38822,38822,0.000000000
+Nearest Neighbor,random,5,tests/random/random_5_3.txt,1,SUCCESS,0.004800000,10,39432,38822,1.571274020
+2-Opt,random,5,tests/random/random_5_3.txt,1,SUCCESS,0.001700000,10,38822,38822,0.000000000
+Brute Force,random,5,tests/random/random_5_4.txt,1,SUCCESS,0.004000000,120,19038,19038,0.000000000
+Held-Karp,random,5,tests/random/random_5_4.txt,1,SUCCESS,0.021600000,56,19038,19038,0.000000000
+Branch and Bound,random,5,tests/random/random_5_4.txt,1,SUCCESS,0.012800000,300,19038,19038,0.000000000
+Nearest Neighbor,random,5,tests/random/random_5_4.txt,1,SUCCESS,0.001800000,10,19298,19038,1.365689673
+2-Opt,random,5,tests/random/random_5_4.txt,1,SUCCESS,0.001600000,5,19038,19038,0.000000000
+Brute Force,random,5,tests/random/random_5_5.txt,1,SUCCESS,0.003000000,120,29476,29476,0.000000000
+Held-Karp,random,5,tests/random/random_5_5.txt,1,SUCCESS,0.013900000,56,29476,29476,0.000000000
+Branch and Bound,random,5,tests/random/random_5_5.txt,1,SUCCESS,0.009800000,320,29476,29476,0.000000000
+Nearest Neighbor,random,5,tests/random/random_5_5.txt,1,SUCCESS,0.001500000,10,29788,29476,1.058488262
+2-Opt,random,5,tests/random/random_5_5.txt,1,SUCCESS,0.001200000,10,29476,29476,0.000000000
+Brute Force,uniform,5,tests/uniform/uniform_5_1.txt,1,SUCCESS,0.004200000,120,50,50,0.000000000
+Held-Karp,uniform,5,tests/uniform/uniform_5_1.txt,1,SUCCESS,0.013600000,56,50,50,0.000000000
+Branch and Bound,uniform,5,tests/uniform/uniform_5_1.txt,1,SUCCESS,0.010300000,120,50,50,0.000000000
+Nearest Neighbor,uniform,5,tests/uniform/uniform_5_1.txt,1,SUCCESS,0.001900000,10,50,50,0.000000000
+2-Opt,uniform,5,tests/uniform/uniform_5_1.txt,1,SUCCESS,0.001300000,5,50,50,0.000000000
+Brute Force,uniform,5,tests/uniform/uniform_5_1.txt,2,SUCCESS,0.002900000,120,50,50,0.000000000
+Held-Karp,uniform,5,tests/uniform/uniform_5_1.txt,2,SUCCESS,0.017500000,56,50,50,0.000000000
+Branch and Bound,uniform,5,tests/uniform/uniform_5_1.txt,2,SUCCESS,0.005000000,120,50,50,0.000000000
+Nearest Neighbor,uniform,5,tests/uniform/uniform_5_1.txt,2,SUCCESS,0.001600000,10,50,50,0.000000000
+2-Opt,uniform,5,tests/uniform/uniform_5_1.txt,2,SUCCESS,0.002900000,5,50,50,0.000000000
+Brute Force,uniform,5,tests/uniform/uniform_5_1.txt,3,SUCCESS,0.005900000,120,50,50,0.000000000
+Held-Karp,uniform,5,tests/uniform/uniform_5_1.txt,3,SUCCESS,0.015000000,56,50,50,0.000000000
+Branch and Bound,uniform,5,tests/uniform/uniform_5_1.txt,3,SUCCESS,0.008600000,120,50,50,0.000000000
+Nearest Neighbor,uniform,5,tests/uniform/uniform_5_1.txt,3,SUCCESS,0.002100000,10,50,50,0.000000000
+2-Opt,uniform,5,tests/uniform/uniform_5_1.txt,3,SUCCESS,0.001200000,5,50,50,0.000000000
+Brute Force,uniform,5,tests/uniform/uniform_5_1.txt,4,SUCCESS,0.002600000,120,50,50,0.000000000
+Held-Karp,uniform,5,tests/uniform/uniform_5_1.txt,4,SUCCESS,0.015000000,56,50,50,0.000000000
+Branch and Bound,uniform,5,tests/uniform/uniform_5_1.txt,4,SUCCESS,0.005200000,120,50,50,0.000000000
+Nearest Neighbor,uniform,5,tests/uniform/uniform_5_1.txt,4,SUCCESS,0.001900000,10,50,50,0.000000000
+2-Opt,uniform,5,tests/uniform/uniform_5_1.txt,4,SUCCESS,0.005100000,5,50,50,0.000000000
+Brute Force,uniform,5,tests/uniform/uniform_5_1.txt,5,SUCCESS,0.003400000,120,50,50,0.000000000
+Held-Karp,uniform,5,tests/uniform/uniform_5_1.txt,5,SUCCESS,0.013800000,56,50,50,0.000000000
+Branch and Bound,uniform,5,tests/uniform/uniform_5_1.txt,5,SUCCESS,0.005700000,120,50,50,0.000000000
+Nearest Neighbor,uniform,5,tests/uniform/uniform_5_1.txt,5,SUCCESS,0.001800000,10,50,50,0.000000000
+2-Opt,uniform,5,tests/uniform/uniform_5_1.txt,5,SUCCESS,0.001000000,5,50,50,0.000000000
+Branch and Bound,hard_bnb,5,tests/hard_bnb/hard_bnb_5_1.txt,1,SUCCESS,0.008600000,290,3262,3262,0.000000000
+Branch and Bound,hard_bnb,5,tests/hard_bnb/hard_bnb_5_1.txt,2,SUCCESS,0.005500000,290,3262,3262,0.000000000
+Branch and Bound,hard_bnb,5,tests/hard_bnb/hard_bnb_5_1.txt,3,SUCCESS,0.015600000,290,3262,3262,0.000000000
+Branch and Bound,hard_bnb,5,tests/hard_bnb/hard_bnb_5_1.txt,4,SUCCESS,0.010700000,290,3262,3262,0.000000000
+Branch and Bound,hard_bnb,5,tests/hard_bnb/hard_bnb_5_1.txt,5,SUCCESS,0.010800000,290,3262,3262,0.000000000
+Brute Force,random,6,tests/random/random_6_1.txt,1,SUCCESS,0.005000000,720,23240,23240,0.000000000
+Held-Karp,random,6,tests/random/random_6_1.txt,1,SUCCESS,0.024300000,170,23240,23240,0.000000000
+Branch and Bound,random,6,tests/random/random_6_1.txt,1,SUCCESS,0.022000000,1098,23240,23240,0.000000000
+Nearest Neighbor,random,6,tests/random/random_6_1.txt,1,SUCCESS,0.002500000,15,23822,23240,2.504302926
+2-Opt,random,6,tests/random/random_6_1.txt,1,SUCCESS,0.001800000,27,23240,23240,0.000000000
+Brute Force,random,6,tests/random/random_6_2.txt,1,SUCCESS,0.004500000,720,36594,36594,0.000000000
+Held-Karp,random,6,tests/random/random_6_2.txt,1,SUCCESS,0.025000000,170,36594,36594,0.000000000
+Branch and Bound,random,6,tests/random/random_6_2.txt,1,SUCCESS,0.028000000,1470,36594,36594,0.000000000
+Nearest Neighbor,random,6,tests/random/random_6_2.txt,1,SUCCESS,0.002400000,15,40734,36594,11.313330054
+2-Opt,random,6,tests/random/random_6_2.txt,1,SUCCESS,0.001400000,18,36594,36594,0.000000000
+Brute Force,random,6,tests/random/random_6_3.txt,1,SUCCESS,0.005000000,720,30700,30700,0.000000000
+Held-Karp,random,6,tests/random/random_6_3.txt,1,SUCCESS,0.021100000,170,30700,30700,0.000000000
+Branch and Bound,random,6,tests/random/random_6_3.txt,1,SUCCESS,0.023900000,1362,30700,30700,0.000000000
+Nearest Neighbor,random,6,tests/random/random_6_3.txt,1,SUCCESS,0.007900000,15,31802,30700,3.589576547
+2-Opt,random,6,tests/random/random_6_3.txt,1,SUCCESS,0.003000000,18,30700,30700,0.000000000
+Brute Force,random,6,tests/random/random_6_4.txt,1,SUCCESS,0.004400000,720,24036,24036,0.000000000
+Held-Karp,random,6,tests/random/random_6_4.txt,1,SUCCESS,0.021600000,170,24036,24036,0.000000000
+Branch and Bound,random,6,tests/random/random_6_4.txt,1,SUCCESS,0.021700000,1386,24036,24036,0.000000000
+Nearest Neighbor,random,6,tests/random/random_6_4.txt,1,SUCCESS,0.002100000,15,24036,24036,0.000000000
+2-Opt,random,6,tests/random/random_6_4.txt,1,SUCCESS,0.001500000,18,24036,24036,0.000000000
+Brute Force,random,6,tests/random/random_6_5.txt,1,SUCCESS,0.005900000,720,19438,19438,0.000000000
+Held-Karp,random,6,tests/random/random_6_5.txt,1,SUCCESS,0.089600000,170,19438,19438,0.000000000
+Branch and Bound,random,6,tests/random/random_6_5.txt,1,SUCCESS,0.032900000,1350,19438,19438,0.000000000
+Nearest Neighbor,random,6,tests/random/random_6_5.txt,1,SUCCESS,0.004500000,15,19790,19438,1.810885894
+2-Opt,random,6,tests/random/random_6_5.txt,1,SUCCESS,0.002100000,18,19438,19438,0.000000000
+Brute Force,uniform,6,tests/uniform/uniform_6_1.txt,1,SUCCESS,0.004100000,720,60,60,0.000000000
+Held-Karp,uniform,6,tests/uniform/uniform_6_1.txt,1,SUCCESS,0.024000000,170,60,60,0.000000000
+Branch and Bound,uniform,6,tests/uniform/uniform_6_1.txt,1,SUCCESS,0.007100000,270,60,60,0.000000000
+Nearest Neighbor,uniform,6,tests/uniform/uniform_6_1.txt,1,SUCCESS,0.001800000,15,60,60,0.000000000
+2-Opt,uniform,6,tests/uniform/uniform_6_1.txt,1,SUCCESS,0.001900000,9,60,60,0.000000000
+Brute Force,uniform,6,tests/uniform/uniform_6_1.txt,2,SUCCESS,0.004400000,720,60,60,0.000000000
+Held-Karp,uniform,6,tests/uniform/uniform_6_1.txt,2,SUCCESS,0.024200000,170,60,60,0.000000000
+Branch and Bound,uniform,6,tests/uniform/uniform_6_1.txt,2,SUCCESS,0.006700000,270,60,60,0.000000000
+Nearest Neighbor,uniform,6,tests/uniform/uniform_6_1.txt,2,SUCCESS,0.002000000,15,60,60,0.000000000
+2-Opt,uniform,6,tests/uniform/uniform_6_1.txt,2,SUCCESS,0.001100000,9,60,60,0.000000000
+Brute Force,uniform,6,tests/uniform/uniform_6_1.txt,3,SUCCESS,0.003900000,720,60,60,0.000000000
+Held-Karp,uniform,6,tests/uniform/uniform_6_1.txt,3,SUCCESS,0.019100000,170,60,60,0.000000000
+Branch and Bound,uniform,6,tests/uniform/uniform_6_1.txt,3,SUCCESS,0.005700000,270,60,60,0.000000000
+Nearest Neighbor,uniform,6,tests/uniform/uniform_6_1.txt,3,SUCCESS,0.001900000,15,60,60,0.000000000
+2-Opt,uniform,6,tests/uniform/uniform_6_1.txt,3,SUCCESS,0.002400000,9,60,60,0.000000000
+Brute Force,uniform,6,tests/uniform/uniform_6_1.txt,4,SUCCESS,0.003800000,720,60,60,0.000000000
+Held-Karp,uniform,6,tests/uniform/uniform_6_1.txt,4,SUCCESS,0.021500000,170,60,60,0.000000000
+Branch and Bound,uniform,6,tests/uniform/uniform_6_1.txt,4,SUCCESS,0.005300000,270,60,60,0.000000000
+Nearest Neighbor,uniform,6,tests/uniform/uniform_6_1.txt,4,SUCCESS,0.001400000,15,60,60,0.000000000
+2-Opt,uniform,6,tests/uniform/uniform_6_1.txt,4,SUCCESS,0.001000000,9,60,60,0.000000000
+Brute Force,uniform,6,tests/uniform/uniform_6_1.txt,5,SUCCESS,0.003200000,720,60,60,0.000000000
+Held-Karp,uniform,6,tests/uniform/uniform_6_1.txt,5,SUCCESS,0.016700000,170,60,60,0.000000000
+Branch and Bound,uniform,6,tests/uniform/uniform_6_1.txt,5,SUCCESS,0.004200000,270,60,60,0.000000000
+Nearest Neighbor,uniform,6,tests/uniform/uniform_6_1.txt,5,SUCCESS,0.004600000,15,60,60,0.000000000
+2-Opt,uniform,6,tests/uniform/uniform_6_1.txt,5,SUCCESS,0.002800000,9,60,60,0.000000000
+Branch and Bound,hard_bnb,6,tests/hard_bnb/hard_bnb_6_1.txt,1,SUCCESS,0.023000000,1230,3146,3146,0.000000000
+Branch and Bound,hard_bnb,6,tests/hard_bnb/hard_bnb_6_1.txt,2,SUCCESS,0.021700000,1230,3146,3146,0.000000000
+Branch and Bound,hard_bnb,6,tests/hard_bnb/hard_bnb_6_1.txt,3,SUCCESS,0.014900000,1230,3146,3146,0.000000000
+Branch and Bound,hard_bnb,6,tests/hard_bnb/hard_bnb_6_1.txt,4,SUCCESS,0.011100000,1230,3146,3146,0.000000000
+Branch and Bound,hard_bnb,6,tests/hard_bnb/hard_bnb_6_1.txt,5,SUCCESS,0.011700000,1230,3146,3146,0.000000000
+Brute Force,random,7,tests/random/random_7_1.txt,1,SUCCESS,0.018600000,5040,25190,25190,0.000000000
+Held-Karp,random,7,tests/random/random_7_1.txt,1,SUCCESS,0.065800000,492,25190,25190,0.000000000
+Branch and Bound,random,7,tests/random/random_7_1.txt,1,SUCCESS,0.084700000,6580,25190,25190,0.000000000
+Nearest Neighbor,random,7,tests/random/random_7_1.txt,1,SUCCESS,0.002300000,21,29044,25190,15.299722112
+2-Opt,random,7,tests/random/random_7_1.txt,1,SUCCESS,0.005500000,42,27148,25190,7.772925764
+Brute Force,random,7,tests/random/random_7_2.txt,1,SUCCESS,0.014600000,5040,32862,32862,0.000000000
+Held-Karp,random,7,tests/random/random_7_2.txt,1,SUCCESS,0.041900000,492,32862,32862,0.000000000
+Branch and Bound,random,7,tests/random/random_7_2.txt,1,SUCCESS,0.078500000,7672,32862,32862,0.000000000
+Nearest Neighbor,random,7,tests/random/random_7_2.txt,1,SUCCESS,0.002100000,21,35240,32862,7.236321587
+2-Opt,random,7,tests/random/random_7_2.txt,1,SUCCESS,0.003200000,42,32862,32862,0.000000000
+Brute Force,random,7,tests/random/random_7_3.txt,1,SUCCESS,0.011100000,5040,36782,36782,0.000000000
+Held-Karp,random,7,tests/random/random_7_3.txt,1,SUCCESS,0.042000000,492,36782,36782,0.000000000
+Branch and Bound,random,7,tests/random/random_7_3.txt,1,SUCCESS,0.051000000,5236,36782,36782,0.000000000
+Nearest Neighbor,random,7,tests/random/random_7_3.txt,1,SUCCESS,0.003600000,21,36782,36782,0.000000000
+2-Opt,random,7,tests/random/random_7_3.txt,1,SUCCESS,0.002000000,28,36782,36782,0.000000000
+Brute Force,random,7,tests/random/random_7_4.txt,1,SUCCESS,0.011100000,5040,36364,36364,0.000000000
+Held-Karp,random,7,tests/random/random_7_4.txt,1,SUCCESS,0.041700000,492,36364,36364,0.000000000
+Branch and Bound,random,7,tests/random/random_7_4.txt,1,SUCCESS,0.058800000,4032,36364,36364,0.000000000
+Nearest Neighbor,random,7,tests/random/random_7_4.txt,1,SUCCESS,0.002600000,21,36364,36364,0.000000000
+2-Opt,random,7,tests/random/random_7_4.txt,1,SUCCESS,0.001700000,42,36364,36364,0.000000000
+Brute Force,random,7,tests/random/random_7_5.txt,1,SUCCESS,0.014900000,5040,29296,29296,0.000000000
+Held-Karp,random,7,tests/random/random_7_5.txt,1,SUCCESS,0.040600000,492,29296,29296,0.000000000
+Branch and Bound,random,7,tests/random/random_7_5.txt,1,SUCCESS,0.067500000,7196,29296,29296,0.000000000
+Nearest Neighbor,random,7,tests/random/random_7_5.txt,1,SUCCESS,0.001900000,21,29898,29296,2.054888039
+2-Opt,random,7,tests/random/random_7_5.txt,1,SUCCESS,0.003000000,28,29296,29296,0.000000000
+Brute Force,uniform,7,tests/uniform/uniform_7_1.txt,1,SUCCESS,0.019200000,5040,70,70,0.000000000
+Held-Karp,uniform,7,tests/uniform/uniform_7_1.txt,1,SUCCESS,0.071100000,492,70,70,0.000000000
+Branch and Bound,uniform,7,tests/uniform/uniform_7_1.txt,1,SUCCESS,0.010100000,532,70,70,0.000000000
+Nearest Neighbor,uniform,7,tests/uniform/uniform_7_1.txt,1,SUCCESS,0.002300000,21,70,70,0.000000000
+2-Opt,uniform,7,tests/uniform/uniform_7_1.txt,1,SUCCESS,0.001200000,14,70,70,0.000000000
+Brute Force,uniform,7,tests/uniform/uniform_7_1.txt,2,SUCCESS,0.013800000,5040,70,70,0.000000000
+Held-Karp,uniform,7,tests/uniform/uniform_7_1.txt,2,SUCCESS,0.047800000,492,70,70,0.000000000
+Branch and Bound,uniform,7,tests/uniform/uniform_7_1.txt,2,SUCCESS,0.006600000,532,70,70,0.000000000
+Nearest Neighbor,uniform,7,tests/uniform/uniform_7_1.txt,2,SUCCESS,0.002600000,21,70,70,0.000000000
+2-Opt,uniform,7,tests/uniform/uniform_7_1.txt,2,SUCCESS,0.001400000,14,70,70,0.000000000
+Brute Force,uniform,7,tests/uniform/uniform_7_1.txt,3,SUCCESS,0.014800000,5040,70,70,0.000000000
+Held-Karp,uniform,7,tests/uniform/uniform_7_1.txt,3,SUCCESS,0.044100000,492,70,70,0.000000000
+Branch and Bound,uniform,7,tests/uniform/uniform_7_1.txt,3,SUCCESS,0.009300000,532,70,70,0.000000000
+Nearest Neighbor,uniform,7,tests/uniform/uniform_7_1.txt,3,SUCCESS,0.001800000,21,70,70,0.000000000
+2-Opt,uniform,7,tests/uniform/uniform_7_1.txt,3,SUCCESS,0.001100000,14,70,70,0.000000000
+Brute Force,uniform,7,tests/uniform/uniform_7_1.txt,4,SUCCESS,0.016400000,5040,70,70,0.000000000
+Held-Karp,uniform,7,tests/uniform/uniform_7_1.txt,4,SUCCESS,0.041200000,492,70,70,0.000000000
+Branch and Bound,uniform,7,tests/uniform/uniform_7_1.txt,4,SUCCESS,0.009900000,532,70,70,0.000000000
+Nearest Neighbor,uniform,7,tests/uniform/uniform_7_1.txt,4,SUCCESS,0.002100000,21,70,70,0.000000000
+2-Opt,uniform,7,tests/uniform/uniform_7_1.txt,4,SUCCESS,0.001200000,14,70,70,0.000000000
+Brute Force,uniform,7,tests/uniform/uniform_7_1.txt,5,SUCCESS,0.013500000,5040,70,70,0.000000000
+Held-Karp,uniform,7,tests/uniform/uniform_7_1.txt,5,SUCCESS,0.064300000,492,70,70,0.000000000
+Branch and Bound,uniform,7,tests/uniform/uniform_7_1.txt,5,SUCCESS,0.009200000,532,70,70,0.000000000
+Nearest Neighbor,uniform,7,tests/uniform/uniform_7_1.txt,5,SUCCESS,0.002200000,21,70,70,0.000000000
+2-Opt,uniform,7,tests/uniform/uniform_7_1.txt,5,SUCCESS,0.001000000,14,70,70,0.000000000
+Branch and Bound,hard_bnb,7,tests/hard_bnb/hard_bnb_7_1.txt,1,SUCCESS,0.061500000,6300,3484,3484,0.000000000
+Branch and Bound,hard_bnb,7,tests/hard_bnb/hard_bnb_7_1.txt,2,SUCCESS,0.047900000,6300,3484,3484,0.000000000
+Branch and Bound,hard_bnb,7,tests/hard_bnb/hard_bnb_7_1.txt,3,SUCCESS,0.063700000,6300,3484,3484,0.000000000
+Branch and Bound,hard_bnb,7,tests/hard_bnb/hard_bnb_7_1.txt,4,SUCCESS,0.047800000,6300,3484,3484,0.000000000
+Branch and Bound,hard_bnb,7,tests/hard_bnb/hard_bnb_7_1.txt,5,SUCCESS,0.045700000,6300,3484,3484,0.000000000
+Brute Force,random,8,tests/random/random_8_1.txt,1,SUCCESS,0.075800000,40320,32020,32020,0.000000000
+Held-Karp,random,8,tests/random/random_8_1.txt,1,SUCCESS,0.114000000,1358,32020,32020,0.000000000
+Branch and Bound,random,8,tests/random/random_8_1.txt,1,SUCCESS,0.094500000,12296,32020,32020,0.000000000
+Nearest Neighbor,random,8,tests/random/random_8_1.txt,1,SUCCESS,0.002200000,28,33746,32020,5.390381012
+2-Opt,random,8,tests/random/random_8_1.txt,1,SUCCESS,0.002100000,60,32020,32020,0.000000000
+Brute Force,random,8,tests/random/random_8_2.txt,1,SUCCESS,0.084700000,40320,29648,29648,0.000000000
+Held-Karp,random,8,tests/random/random_8_2.txt,1,SUCCESS,0.081400000,1358,29648,29648,0.000000000
+Branch and Bound,random,8,tests/random/random_8_2.txt,1,SUCCESS,0.291300000,41416,29648,29648,0.000000000
+Nearest Neighbor,random,8,tests/random/random_8_2.txt,1,SUCCESS,0.004100000,28,34834,29648,17.491905019
+2-Opt,random,8,tests/random/random_8_2.txt,1,SUCCESS,0.002400000,40,29648,29648,0.000000000
+Brute Force,random,8,tests/random/random_8_3.txt,1,SUCCESS,0.092700000,40320,32556,32556,0.000000000
+Held-Karp,random,8,tests/random/random_8_3.txt,1,SUCCESS,0.083900000,1358,32556,32556,0.000000000
+Branch and Bound,random,8,tests/random/random_8_3.txt,1,SUCCESS,0.216000000,29160,32556,32556,0.000000000
+Nearest Neighbor,random,8,tests/random/random_8_3.txt,1,SUCCESS,0.006800000,28,35126,32556,7.894090183
+2-Opt,random,8,tests/random/random_8_3.txt,1,SUCCESS,0.001900000,60,32556,32556,0.000000000
+Brute Force,random,8,tests/random/random_8_4.txt,1,SUCCESS,0.071300000,40320,32462,32462,0.000000000
+Held-Karp,random,8,tests/random/random_8_4.txt,1,SUCCESS,0.122400000,1358,32462,32462,0.000000000
+Branch and Bound,random,8,tests/random/random_8_4.txt,1,SUCCESS,0.097300000,12600,32462,32462,0.000000000
+Nearest Neighbor,random,8,tests/random/random_8_4.txt,1,SUCCESS,0.002400000,28,34804,32462,7.214589366
+2-Opt,random,8,tests/random/random_8_4.txt,1,SUCCESS,0.001700000,40,32462,32462,0.000000000
+Brute Force,random,8,tests/random/random_8_5.txt,1,SUCCESS,0.114400000,40320,31904,31904,0.000000000
+Held-Karp,random,8,tests/random/random_8_5.txt,1,SUCCESS,0.081600000,1358,31904,31904,0.000000000
+Branch and Bound,random,8,tests/random/random_8_5.txt,1,SUCCESS,0.281500000,40040,31904,31904,0.000000000
+Nearest Neighbor,random,8,tests/random/random_8_5.txt,1,SUCCESS,0.001900000,28,36544,31904,14.543630893
+2-Opt,random,8,tests/random/random_8_5.txt,1,SUCCESS,0.001500000,40,31904,31904,0.000000000
+Brute Force,uniform,8,tests/uniform/uniform_8_1.txt,1,SUCCESS,0.101800000,40320,80,80,0.000000000
+Held-Karp,uniform,8,tests/uniform/uniform_8_1.txt,1,SUCCESS,0.079400000,1358,80,80,0.000000000
+Branch and Bound,uniform,8,tests/uniform/uniform_8_1.txt,1,SUCCESS,0.009700000,952,80,80,0.000000000
+Nearest Neighbor,uniform,8,tests/uniform/uniform_8_1.txt,1,SUCCESS,0.002100000,28,80,80,0.000000000
+2-Opt,uniform,8,tests/uniform/uniform_8_1.txt,1,SUCCESS,0.001600000,20,80,80,0.000000000
+Brute Force,uniform,8,tests/uniform/uniform_8_1.txt,2,SUCCESS,0.085400000,40320,80,80,0.000000000
+Held-Karp,uniform,8,tests/uniform/uniform_8_1.txt,2,SUCCESS,0.079900000,1358,80,80,0.000000000
+Branch and Bound,uniform,8,tests/uniform/uniform_8_1.txt,2,SUCCESS,0.010300000,952,80,80,0.000000000
+Nearest Neighbor,uniform,8,tests/uniform/uniform_8_1.txt,2,SUCCESS,0.002000000,28,80,80,0.000000000
+2-Opt,uniform,8,tests/uniform/uniform_8_1.txt,2,SUCCESS,0.001100000,20,80,80,0.000000000
+Brute Force,uniform,8,tests/uniform/uniform_8_1.txt,3,SUCCESS,0.181900000,40320,80,80,0.000000000
+Held-Karp,uniform,8,tests/uniform/uniform_8_1.txt,3,SUCCESS,0.104200000,1358,80,80,0.000000000
+Branch and Bound,uniform,8,tests/uniform/uniform_8_1.txt,3,SUCCESS,0.011600000,952,80,80,0.000000000
+Nearest Neighbor,uniform,8,tests/uniform/uniform_8_1.txt,3,SUCCESS,0.002900000,28,80,80,0.000000000
+2-Opt,uniform,8,tests/uniform/uniform_8_1.txt,3,SUCCESS,0.001100000,20,80,80,0.000000000
+Brute Force,uniform,8,tests/uniform/uniform_8_1.txt,4,SUCCESS,0.065200000,40320,80,80,0.000000000
+Held-Karp,uniform,8,tests/uniform/uniform_8_1.txt,4,SUCCESS,0.123900000,1358,80,80,0.000000000
+Branch and Bound,uniform,8,tests/uniform/uniform_8_1.txt,4,SUCCESS,0.011400000,952,80,80,0.000000000
+Nearest Neighbor,uniform,8,tests/uniform/uniform_8_1.txt,4,SUCCESS,0.001800000,28,80,80,0.000000000
+2-Opt,uniform,8,tests/uniform/uniform_8_1.txt,4,SUCCESS,0.001300000,20,80,80,0.000000000
+Brute Force,uniform,8,tests/uniform/uniform_8_1.txt,5,SUCCESS,0.100600000,40320,80,80,0.000000000
+Held-Karp,uniform,8,tests/uniform/uniform_8_1.txt,5,SUCCESS,0.080100000,1358,80,80,0.000000000
+Branch and Bound,uniform,8,tests/uniform/uniform_8_1.txt,5,SUCCESS,0.012600000,952,80,80,0.000000000
+Nearest Neighbor,uniform,8,tests/uniform/uniform_8_1.txt,5,SUCCESS,0.003200000,28,80,80,0.000000000
+2-Opt,uniform,8,tests/uniform/uniform_8_1.txt,5,SUCCESS,0.001300000,20,80,80,0.000000000
+Branch and Bound,hard_bnb,8,tests/hard_bnb/hard_bnb_8_1.txt,1,SUCCESS,0.198400000,27032,2512,2512,0.000000000
+Branch and Bound,hard_bnb,8,tests/hard_bnb/hard_bnb_8_1.txt,2,SUCCESS,0.174400000,27032,2512,2512,0.000000000
+Branch and Bound,hard_bnb,8,tests/hard_bnb/hard_bnb_8_1.txt,3,SUCCESS,0.283800000,27032,2512,2512,0.000000000
+Branch and Bound,hard_bnb,8,tests/hard_bnb/hard_bnb_8_1.txt,4,SUCCESS,0.199700000,27032,2512,2512,0.000000000
+Branch and Bound,hard_bnb,8,tests/hard_bnb/hard_bnb_8_1.txt,5,SUCCESS,0.170300000,27032,2512,2512,0.000000000
+Brute Force,random,9,tests/random/random_9_1.txt,1,SUCCESS,1.039500000,362880,27350,27350,0.000000000
+Held-Karp,random,9,tests/random/random_9_1.txt,1,SUCCESS,0.247100000,3600,27350,27350,0.000000000
+Branch and Bound,random,9,tests/random/random_9_1.txt,1,SUCCESS,0.586300000,96228,27350,27350,0.000000000
+Nearest Neighbor,random,9,tests/random/random_9_1.txt,1,SUCCESS,0.004600000,36,27350,27350,0.000000000
+2-Opt,random,9,tests/random/random_9_1.txt,1,SUCCESS,0.002200000,54,27350,27350,0.000000000
+Brute Force,random,9,tests/random/random_9_2.txt,1,SUCCESS,1.040700000,362880,37172,37172,0.000000000
+Held-Karp,random,9,tests/random/random_9_2.txt,1,SUCCESS,0.192300000,3600,37172,37172,0.000000000
+Branch and Bound,random,9,tests/random/random_9_2.txt,1,SUCCESS,0.447400000,70740,37172,37172,0.000000000
+Nearest Neighbor,random,9,tests/random/random_9_2.txt,1,SUCCESS,0.002500000,36,42436,37172,14.161196600
+2-Opt,random,9,tests/random/random_9_2.txt,1,SUCCESS,0.004200000,54,37172,37172,0.000000000
+Brute Force,random,9,tests/random/random_9_3.txt,1,SUCCESS,1.086300000,362880,34162,34162,0.000000000
+Held-Karp,random,9,tests/random/random_9_3.txt,1,SUCCESS,0.336200000,3600,34162,34162,0.000000000
+Branch and Bound,random,9,tests/random/random_9_3.txt,1,SUCCESS,0.590100000,94446,34162,34162,0.000000000
+Nearest Neighbor,random,9,tests/random/random_9_3.txt,1,SUCCESS,0.003600000,36,42980,34162,25.812306071
+2-Opt,random,9,tests/random/random_9_3.txt,1,SUCCESS,0.002300000,54,35828,34162,4.876763656
+Brute Force,random,9,tests/random/random_9_4.txt,1,SUCCESS,1.078100000,362880,33386,33386,0.000000000
+Held-Karp,random,9,tests/random/random_9_4.txt,1,SUCCESS,0.183700000,3600,33386,33386,0.000000000
+Branch and Bound,random,9,tests/random/random_9_4.txt,1,SUCCESS,0.860300000,139950,33386,33386,0.000000000
+Nearest Neighbor,random,9,tests/random/random_9_4.txt,1,SUCCESS,0.006300000,36,34600,33386,3.636254718
+2-Opt,random,9,tests/random/random_9_4.txt,1,SUCCESS,0.002400000,81,33386,33386,0.000000000
+Brute Force,random,9,tests/random/random_9_5.txt,1,SUCCESS,0.661900000,362880,39064,39064,0.000000000
+Held-Karp,random,9,tests/random/random_9_5.txt,1,SUCCESS,0.337400000,3600,39064,39064,0.000000000
+Branch and Bound,random,9,tests/random/random_9_5.txt,1,SUCCESS,0.675700000,114606,39064,39064,0.000000000
+Nearest Neighbor,random,9,tests/random/random_9_5.txt,1,SUCCESS,0.002300000,36,40158,39064,2.800532460
+2-Opt,random,9,tests/random/random_9_5.txt,1,SUCCESS,0.002000000,81,39064,39064,0.000000000
+Brute Force,uniform,9,tests/uniform/uniform_9_1.txt,1,SUCCESS,0.827100000,362880,90,90,0.000000000
+Held-Karp,uniform,9,tests/uniform/uniform_9_1.txt,1,SUCCESS,0.157600000,3600,90,90,0.000000000
+Branch and Bound,uniform,9,tests/uniform/uniform_9_1.txt,1,SUCCESS,0.012200000,1584,90,90,0.000000000
+Nearest Neighbor,uniform,9,tests/uniform/uniform_9_1.txt,1,SUCCESS,0.004400000,36,90,90,0.000000000
+2-Opt,uniform,9,tests/uniform/uniform_9_1.txt,1,SUCCESS,0.002700000,27,90,90,0.000000000
+Brute Force,uniform,9,tests/uniform/uniform_9_1.txt,2,SUCCESS,0.919700000,362880,90,90,0.000000000
+Held-Karp,uniform,9,tests/uniform/uniform_9_1.txt,2,SUCCESS,0.160700000,3600,90,90,0.000000000
+Branch and Bound,uniform,9,tests/uniform/uniform_9_1.txt,2,SUCCESS,0.011300000,1584,90,90,0.000000000
+Nearest Neighbor,uniform,9,tests/uniform/uniform_9_1.txt,2,SUCCESS,0.002000000,36,90,90,0.000000000
+2-Opt,uniform,9,tests/uniform/uniform_9_1.txt,2,SUCCESS,0.001200000,27,90,90,0.000000000
+Brute Force,uniform,9,tests/uniform/uniform_9_1.txt,3,SUCCESS,0.890100000,362880,90,90,0.000000000
+Held-Karp,uniform,9,tests/uniform/uniform_9_1.txt,3,SUCCESS,0.368900000,3600,90,90,0.000000000
+Branch and Bound,uniform,9,tests/uniform/uniform_9_1.txt,3,SUCCESS,0.018200000,1584,90,90,0.000000000
+Nearest Neighbor,uniform,9,tests/uniform/uniform_9_1.txt,3,SUCCESS,0.003300000,36,90,90,0.000000000
+2-Opt,uniform,9,tests/uniform/uniform_9_1.txt,3,SUCCESS,0.001400000,27,90,90,0.000000000
+Brute Force,uniform,9,tests/uniform/uniform_9_1.txt,4,SUCCESS,1.171300000,362880,90,90,0.000000000
+Held-Karp,uniform,9,tests/uniform/uniform_9_1.txt,4,SUCCESS,0.148300000,3600,90,90,0.000000000
+Branch and Bound,uniform,9,tests/uniform/uniform_9_1.txt,4,SUCCESS,0.012600000,1584,90,90,0.000000000
+Nearest Neighbor,uniform,9,tests/uniform/uniform_9_1.txt,4,SUCCESS,0.002000000,36,90,90,0.000000000
+2-Opt,uniform,9,tests/uniform/uniform_9_1.txt,4,SUCCESS,0.001200000,27,90,90,0.000000000
+Brute Force,uniform,9,tests/uniform/uniform_9_1.txt,5,SUCCESS,0.712100000,362880,90,90,0.000000000
+Held-Karp,uniform,9,tests/uniform/uniform_9_1.txt,5,SUCCESS,0.146900000,3600,90,90,0.000000000
+Branch and Bound,uniform,9,tests/uniform/uniform_9_1.txt,5,SUCCESS,0.013300000,1584,90,90,0.000000000
+Nearest Neighbor,uniform,9,tests/uniform/uniform_9_1.txt,5,SUCCESS,0.002300000,36,90,90,0.000000000
+2-Opt,uniform,9,tests/uniform/uniform_9_1.txt,5,SUCCESS,0.001300000,27,90,90,0.000000000
+Branch and Bound,hard_bnb,9,tests/hard_bnb/hard_bnb_9_1.txt,1,SUCCESS,0.950900000,156150,3366,3366,0.000000000
+Branch and Bound,hard_bnb,9,tests/hard_bnb/hard_bnb_9_1.txt,2,SUCCESS,0.910400000,156150,3366,3366,0.000000000
+Branch and Bound,hard_bnb,9,tests/hard_bnb/hard_bnb_9_1.txt,3,SUCCESS,0.983100000,156150,3366,3366,0.000000000
+Branch and Bound,hard_bnb,9,tests/hard_bnb/hard_bnb_9_1.txt,4,SUCCESS,0.953100000,156150,3366,3366,0.000000000
+Branch and Bound,hard_bnb,9,tests/hard_bnb/hard_bnb_9_1.txt,5,SUCCESS,0.927600000,156150,3366,3366,0.000000000
+Brute Force,random,10,tests/random/random_10_1.txt,1,SUCCESS,8.981000000,3628800,37246,37246,0.000000000
+Held-Karp,random,10,tests/random/random_10_1.txt,1,SUCCESS,0.371900000,9234,37246,37246,0.000000000
+Branch and Bound,random,10,tests/random/random_10_1.txt,1,SUCCESS,1.746300000,326830,37246,37246,0.000000000
+Nearest Neighbor,random,10,tests/random/random_10_1.txt,1,SUCCESS,0.002300000,45,37636,37246,1.047092305
+2-Opt,random,10,tests/random/random_10_1.txt,1,SUCCESS,0.002600000,105,37246,37246,0.000000000
+Brute Force,random,10,tests/random/random_10_2.txt,1,SUCCESS,6.057300000,3628800,32714,32714,0.000000000
+Held-Karp,random,10,tests/random/random_10_2.txt,1,SUCCESS,0.337600000,9234,32714,32714,0.000000000
+Branch and Bound,random,10,tests/random/random_10_2.txt,1,SUCCESS,3.263300000,572070,32714,32714,0.000000000
+Nearest Neighbor,random,10,tests/random/random_10_2.txt,1,SUCCESS,0.003100000,45,32714,32714,0.000000000
+2-Opt,random,10,tests/random/random_10_2.txt,1,SUCCESS,0.002900000,105,32714,32714,0.000000000
+Brute Force,random,10,tests/random/random_10_3.txt,1,SUCCESS,6.970000000,3628800,33648,33648,0.000000000
+Held-Karp,random,10,tests/random/random_10_3.txt,1,SUCCESS,0.428600000,9234,33648,33648,0.000000000
+Branch and Bound,random,10,tests/random/random_10_3.txt,1,SUCCESS,3.205500000,542670,33648,33648,0.000000000
+Nearest Neighbor,random,10,tests/random/random_10_3.txt,1,SUCCESS,0.005700000,45,40000,33648,18.877793628
+2-Opt,random,10,tests/random/random_10_3.txt,1,SUCCESS,0.002300000,105,34764,33648,3.316690442
+Brute Force,random,10,tests/random/random_10_4.txt,1,SUCCESS,8.383200000,3628800,33348,33348,0.000000000
+Held-Karp,random,10,tests/random/random_10_4.txt,1,SUCCESS,0.748900000,9234,33348,33348,0.000000000
+Branch and Bound,random,10,tests/random/random_10_4.txt,1,SUCCESS,2.595300000,438890,33348,33348,0.000000000
+Nearest Neighbor,random,10,tests/random/random_10_4.txt,1,SUCCESS,0.003000000,45,36510,33348,9.481827996
+2-Opt,random,10,tests/random/random_10_4.txt,1,SUCCESS,0.002100000,70,33846,33348,1.493342929
+Brute Force,random,10,tests/random/random_10_5.txt,1,SUCCESS,11.306100000,3628800,35680,35680,0.000000000
+Held-Karp,random,10,tests/random/random_10_5.txt,1,SUCCESS,0.276400000,9234,35680,35680,0.000000000
+Branch and Bound,random,10,tests/random/random_10_5.txt,1,SUCCESS,10.260200000,1453410,35680,35680,0.000000000
+Nearest Neighbor,random,10,tests/random/random_10_5.txt,1,SUCCESS,0.003000000,45,39842,35680,11.664798206
+2-Opt,random,10,tests/random/random_10_5.txt,1,SUCCESS,0.002300000,105,35680,35680,0.000000000
+Brute Force,uniform,10,tests/uniform/uniform_10_1.txt,1,SUCCESS,7.197100000,3628800,100,100,0.000000000
+Held-Karp,uniform,10,tests/uniform/uniform_10_1.txt,1,SUCCESS,0.251400000,9234,100,100,0.000000000
+Branch and Bound,uniform,10,tests/uniform/uniform_10_1.txt,1,SUCCESS,0.016700000,2490,100,100,0.000000000
+Nearest Neighbor,uniform,10,tests/uniform/uniform_10_1.txt,1,SUCCESS,0.002200000,45,100,100,0.000000000
+2-Opt,uniform,10,tests/uniform/uniform_10_1.txt,1,SUCCESS,0.001200000,35,100,100,0.000000000
+Brute Force,uniform,10,tests/uniform/uniform_10_1.txt,2,SUCCESS,8.032000000,3628800,100,100,0.000000000
+Held-Karp,uniform,10,tests/uniform/uniform_10_1.txt,2,SUCCESS,0.243500000,9234,100,100,0.000000000
+Branch and Bound,uniform,10,tests/uniform/uniform_10_1.txt,2,SUCCESS,0.016100000,2490,100,100,0.000000000
+Nearest Neighbor,uniform,10,tests/uniform/uniform_10_1.txt,2,SUCCESS,0.002300000,45,100,100,0.000000000
+2-Opt,uniform,10,tests/uniform/uniform_10_1.txt,2,SUCCESS,0.001300000,35,100,100,0.000000000
+Brute Force,uniform,10,tests/uniform/uniform_10_1.txt,3,SUCCESS,8.324200000,3628800,100,100,0.000000000
+Held-Karp,uniform,10,tests/uniform/uniform_10_1.txt,3,SUCCESS,0.251900000,9234,100,100,0.000000000
+Branch and Bound,uniform,10,tests/uniform/uniform_10_1.txt,3,SUCCESS,0.016700000,2490,100,100,0.000000000
+Nearest Neighbor,uniform,10,tests/uniform/uniform_10_1.txt,3,SUCCESS,0.002300000,45,100,100,0.000000000
+2-Opt,uniform,10,tests/uniform/uniform_10_1.txt,3,SUCCESS,0.001200000,35,100,100,0.000000000
+Brute Force,uniform,10,tests/uniform/uniform_10_1.txt,4,SUCCESS,8.803700000,3628800,100,100,0.000000000
+Held-Karp,uniform,10,tests/uniform/uniform_10_1.txt,4,SUCCESS,0.245300000,9234,100,100,0.000000000
+Branch and Bound,uniform,10,tests/uniform/uniform_10_1.txt,4,SUCCESS,0.015800000,2490,100,100,0.000000000
+Nearest Neighbor,uniform,10,tests/uniform/uniform_10_1.txt,4,SUCCESS,0.002000000,45,100,100,0.000000000
+2-Opt,uniform,10,tests/uniform/uniform_10_1.txt,4,SUCCESS,0.001300000,35,100,100,0.000000000
+Brute Force,uniform,10,tests/uniform/uniform_10_1.txt,5,SUCCESS,7.357100000,3628800,100,100,0.000000000
+Held-Karp,uniform,10,tests/uniform/uniform_10_1.txt,5,SUCCESS,0.305200000,9234,100,100,0.000000000
+Branch and Bound,uniform,10,tests/uniform/uniform_10_1.txt,5,SUCCESS,0.020200000,2490,100,100,0.000000000
+Nearest Neighbor,uniform,10,tests/uniform/uniform_10_1.txt,5,SUCCESS,0.002700000,45,100,100,0.000000000
+2-Opt,uniform,10,tests/uniform/uniform_10_1.txt,5,SUCCESS,0.001600000,35,100,100,0.000000000
+Branch and Bound,hard_bnb,10,tests/hard_bnb/hard_bnb_10_1.txt,1,SUCCESS,5.166600000,747690,2764,2764,0.000000000
+Branch and Bound,hard_bnb,10,tests/hard_bnb/hard_bnb_10_1.txt,2,SUCCESS,5.544400000,747690,2764,2764,0.000000000
+Branch and Bound,hard_bnb,10,tests/hard_bnb/hard_bnb_10_1.txt,3,SUCCESS,4.843800000,747690,2764,2764,0.000000000
+Branch and Bound,hard_bnb,10,tests/hard_bnb/hard_bnb_10_1.txt,4,SUCCESS,3.946100000,747690,2764,2764,0.000000000
+Branch and Bound,hard_bnb,10,tests/hard_bnb/hard_bnb_10_1.txt,5,SUCCESS,4.334000000,747690,2764,2764,0.000000000
+Brute Force,random,11,tests/random/random_11_1.txt,1,SUCCESS,64.465500000,39916800,39802,39802,0.000000000
+Held-Karp,random,11,tests/random/random_11_1.txt,1,SUCCESS,0.873400000,23060,39802,39802,0.000000000
+Branch and Bound,random,11,tests/random/random_11_1.txt,1,SUCCESS,1.275400000,261074,39802,39802,0.000000000
+Nearest Neighbor,random,11,tests/random/random_11_1.txt,1,SUCCESS,0.002600000,55,45206,39802,13.577207176
+2-Opt,random,11,tests/random/random_11_1.txt,1,SUCCESS,0.002900000,176,39802,39802,0.000000000
+Brute Force,random,11,tests/random/random_11_2.txt,1,SUCCESS,58.475200000,39916800,40816,40816,0.000000000
+Held-Karp,random,11,tests/random/random_11_2.txt,1,SUCCESS,0.824700000,23060,40816,40816,0.000000000
+Branch and Bound,random,11,tests/random/random_11_2.txt,1,SUCCESS,4.895800000,1027180,40816,40816,0.000000000
+Nearest Neighbor,random,11,tests/random/random_11_2.txt,1,SUCCESS,0.003300000,55,41232,40816,1.019208154
+2-Opt,random,11,tests/random/random_11_2.txt,1,SUCCESS,0.003200000,176,40816,40816,0.000000000
+Brute Force,random,11,tests/random/random_11_3.txt,1,SUCCESS,75.898900000,39916800,36812,36812,0.000000000
+Held-Karp,random,11,tests/random/random_11_3.txt,1,SUCCESS,0.792800000,23060,36812,36812,0.000000000
+Branch and Bound,random,11,tests/random/random_11_3.txt,1,SUCCESS,5.001400000,1002870,36812,36812,0.000000000
+Nearest Neighbor,random,11,tests/random/random_11_3.txt,1,SUCCESS,0.005000000,55,40582,36812,10.241225687
+2-Opt,random,11,tests/random/random_11_3.txt,1,SUCCESS,0.003700000,176,37902,36812,2.960990981
+Brute Force,random,11,tests/random/random_11_4.txt,1,SUCCESS,63.050700000,39916800,32846,32846,0.000000000
+Held-Karp,random,11,tests/random/random_11_4.txt,1,SUCCESS,0.641800000,23060,32846,32846,0.000000000
+Branch and Bound,random,11,tests/random/random_11_4.txt,1,SUCCESS,4.323100000,897094,32846,32846,0.000000000
+Nearest Neighbor,random,11,tests/random/random_11_4.txt,1,SUCCESS,0.003900000,55,33612,32846,2.332095232
+2-Opt,random,11,tests/random/random_11_4.txt,1,SUCCESS,0.004800000,132,32846,32846,0.000000000
+Brute Force,random,11,tests/random/random_11_5.txt,1,SUCCESS,67.290400000,39916800,36594,36594,0.000000000
+Held-Karp,random,11,tests/random/random_11_5.txt,1,SUCCESS,0.840200000,23060,36594,36594,0.000000000
+Branch and Bound,random,11,tests/random/random_11_5.txt,1,SUCCESS,9.186700000,1702206,36594,36594,0.000000000
+Nearest Neighbor,random,11,tests/random/random_11_5.txt,1,SUCCESS,0.005700000,55,39012,36594,6.607640597
+2-Opt,random,11,tests/random/random_11_5.txt,1,SUCCESS,0.004600000,88,36594,36594,0.000000000
+Brute Force,uniform,11,tests/uniform/uniform_11_1.txt,1,SUCCESS,60.401300000,39916800,110,110,0.000000000
+Held-Karp,uniform,11,tests/uniform/uniform_11_1.txt,1,SUCCESS,0.870900000,23060,110,110,0.000000000
+Branch and Bound,uniform,11,tests/uniform/uniform_11_1.txt,1,SUCCESS,0.022300000,3740,110,110,0.000000000
+Nearest Neighbor,uniform,11,tests/uniform/uniform_11_1.txt,1,SUCCESS,0.002900000,55,110,110,0.000000000
+2-Opt,uniform,11,tests/uniform/uniform_11_1.txt,1,SUCCESS,0.001500000,44,110,110,0.000000000
+Brute Force,uniform,11,tests/uniform/uniform_11_1.txt,2,SUCCESS,59.983900000,39916800,110,110,0.000000000
+Held-Karp,uniform,11,tests/uniform/uniform_11_1.txt,2,SUCCESS,0.536900000,23060,110,110,0.000000000
+Branch and Bound,uniform,11,tests/uniform/uniform_11_1.txt,2,SUCCESS,0.034800000,3740,110,110,0.000000000
+Nearest Neighbor,uniform,11,tests/uniform/uniform_11_1.txt,2,SUCCESS,0.004000000,55,110,110,0.000000000
+2-Opt,uniform,11,tests/uniform/uniform_11_1.txt,2,SUCCESS,0.001800000,44,110,110,0.000000000
+Brute Force,uniform,11,tests/uniform/uniform_11_1.txt,3,SUCCESS,62.598200000,39916800,110,110,0.000000000
+Held-Karp,uniform,11,tests/uniform/uniform_11_1.txt,3,SUCCESS,0.684700000,23060,110,110,0.000000000
+Branch and Bound,uniform,11,tests/uniform/uniform_11_1.txt,3,SUCCESS,0.020600000,3740,110,110,0.000000000
+Nearest Neighbor,uniform,11,tests/uniform/uniform_11_1.txt,3,SUCCESS,0.005600000,55,110,110,0.000000000
+2-Opt,uniform,11,tests/uniform/uniform_11_1.txt,3,SUCCESS,0.004600000,44,110,110,0.000000000
+Brute Force,uniform,11,tests/uniform/uniform_11_1.txt,4,SUCCESS,63.841900000,39916800,110,110,0.000000000
+Held-Karp,uniform,11,tests/uniform/uniform_11_1.txt,4,SUCCESS,0.657200000,23060,110,110,0.000000000
+Branch and Bound,uniform,11,tests/uniform/uniform_11_1.txt,4,SUCCESS,0.024100000,3740,110,110,0.000000000
+Nearest Neighbor,uniform,11,tests/uniform/uniform_11_1.txt,4,SUCCESS,0.002600000,55,110,110,0.000000000
+2-Opt,uniform,11,tests/uniform/uniform_11_1.txt,4,SUCCESS,0.001500000,44,110,110,0.000000000
+Brute Force,uniform,11,tests/uniform/uniform_11_1.txt,5,SUCCESS,63.195200000,39916800,110,110,0.000000000
+Held-Karp,uniform,11,tests/uniform/uniform_11_1.txt,5,SUCCESS,0.801900000,23060,110,110,0.000000000
+Branch and Bound,uniform,11,tests/uniform/uniform_11_1.txt,5,SUCCESS,0.026500000,3740,110,110,0.000000000
+Nearest Neighbor,uniform,11,tests/uniform/uniform_11_1.txt,5,SUCCESS,0.012500000,55,110,110,0.000000000
+2-Opt,uniform,11,tests/uniform/uniform_11_1.txt,5,SUCCESS,0.002800000,44,110,110,0.000000000
+Branch and Bound,hard_bnb,11,tests/hard_bnb/hard_bnb_11_1.txt,1,SUCCESS,25.984200000,4964828,2355,2355,0.000000000
+Branch and Bound,hard_bnb,11,tests/hard_bnb/hard_bnb_11_1.txt,2,SUCCESS,27.216900000,4964828,2355,2355,0.000000000
+Branch and Bound,hard_bnb,11,tests/hard_bnb/hard_bnb_11_1.txt,3,SUCCESS,25.441700000,4964828,2355,2355,0.000000000
+Branch and Bound,hard_bnb,11,tests/hard_bnb/hard_bnb_11_1.txt,4,SUCCESS,27.155700000,4964828,2355,2355,0.000000000
+Branch and Bound,hard_bnb,11,tests/hard_bnb/hard_bnb_11_1.txt,5,SUCCESS,26.890100000,4964828,2355,2355,0.000000000
+Brute Force,random,12,tests/random/random_12_1.txt,1,SUCCESS,730.371600000,479001600,38650,38650,0.000000000
+Held-Karp,random,12,tests/random/random_12_1.txt,1,SUCCESS,2.558000000,56342,38650,38650,0.000000000
+Branch and Bound,random,12,tests/random/random_12_1.txt,1,SUCCESS,54.506100000,11277636,38650,38650,0.000000000
+Nearest Neighbor,random,12,tests/random/random_12_1.txt,1,SUCCESS,0.003200000,66,46054,38650,19.156532988
+2-Opt,random,12,tests/random/random_12_1.txt,1,SUCCESS,0.003100000,162,38650,38650,0.000000000
+Brute Force,random,12,tests/random/random_12_2.txt,1,SUCCESS,661.902400000,479001600,46720,46720,0.000000000
+Held-Karp,random,12,tests/random/random_12_2.txt,1,SUCCESS,1.990800000,56342,46720,46720,0.000000000
+Branch and Bound,random,12,tests/random/random_12_2.txt,1,SUCCESS,60.385700000,14110452,46720,46720,0.000000000
+Nearest Neighbor,random,12,tests/random/random_12_2.txt,1,SUCCESS,0.005200000,66,51552,46720,10.342465753
+2-Opt,random,12,tests/random/random_12_2.txt,1,SUCCESS,0.004800000,162,48188,46720,3.142123288
+Brute Force,random,12,tests/random/random_12_3.txt,1,SUCCESS,672.299900000,479001600,39430,39430,0.000000000
+Held-Karp,random,12,tests/random/random_12_3.txt,1,SUCCESS,1.849300000,56342,39430,39430,0.000000000
+Branch and Bound,random,12,tests/random/random_12_3.txt,1,SUCCESS,2.771600000,609420,39430,39430,0.000000000
+Nearest Neighbor,random,12,tests/random/random_12_3.txt,1,SUCCESS,0.004700000,66,48028,39430,21.805731676
+2-Opt,random,12,tests/random/random_12_3.txt,1,SUCCESS,0.004500000,162,39430,39430,0.000000000
+Brute Force,random,12,tests/random/random_12_4.txt,1,SUCCESS,621.189400000,479001600,37848,37848,0.000000000
+Held-Karp,random,12,tests/random/random_12_4.txt,1,SUCCESS,1.880400000,56342,37848,37848,0.000000000
+Branch and Bound,random,12,tests/random/random_12_4.txt,1,SUCCESS,11.840900000,2742924,37848,37848,0.000000000
+Nearest Neighbor,random,12,tests/random/random_12_4.txt,1,SUCCESS,0.004400000,66,38492,37848,1.701543014
+2-Opt,random,12,tests/random/random_12_4.txt,1,SUCCESS,0.003100000,162,37866,37848,0.047558656
+Brute Force,random,12,tests/random/random_12_5.txt,1,SUCCESS,614.625800000,479001600,41908,41908,0.000000000
+Held-Karp,random,12,tests/random/random_12_5.txt,1,SUCCESS,2.064800000,56342,41908,41908,0.000000000
+Branch and Bound,random,12,tests/random/random_12_5.txt,1,SUCCESS,52.832600000,12219228,41908,41908,0.000000000
+Nearest Neighbor,random,12,tests/random/random_12_5.txt,1,SUCCESS,0.004600000,66,51390,41908,22.625751646
+2-Opt,random,12,tests/random/random_12_5.txt,1,SUCCESS,0.003100000,162,42452,41908,1.298081512
+Brute Force,uniform,12,tests/uniform/uniform_12_1.txt,1,SUCCESS,638.468700000,479001600,120,120,0.000000000
+Held-Karp,uniform,12,tests/uniform/uniform_12_1.txt,1,SUCCESS,1.343600000,56342,120,120,0.000000000
+Branch and Bound,uniform,12,tests/uniform/uniform_12_1.txt,1,SUCCESS,0.032300000,5412,120,120,0.000000000
+Nearest Neighbor,uniform,12,tests/uniform/uniform_12_1.txt,1,SUCCESS,0.003300000,66,120,120,0.000000000
+2-Opt,uniform,12,tests/uniform/uniform_12_1.txt,1,SUCCESS,0.002000000,54,120,120,0.000000000
+Brute Force,uniform,12,tests/uniform/uniform_12_1.txt,2,SUCCESS,649.121000000,479001600,120,120,0.000000000
+Held-Karp,uniform,12,tests/uniform/uniform_12_1.txt,2,SUCCESS,2.206100000,56342,120,120,0.000000000
+Branch and Bound,uniform,12,tests/uniform/uniform_12_1.txt,2,SUCCESS,0.032700000,5412,120,120,0.000000000
+Nearest Neighbor,uniform,12,tests/uniform/uniform_12_1.txt,2,SUCCESS,0.003500000,66,120,120,0.000000000
+2-Opt,uniform,12,tests/uniform/uniform_12_1.txt,2,SUCCESS,0.002900000,54,120,120,0.000000000
+Brute Force,uniform,12,tests/uniform/uniform_12_1.txt,3,SUCCESS,672.136000000,479001600,120,120,0.000000000
+Held-Karp,uniform,12,tests/uniform/uniform_12_1.txt,3,SUCCESS,1.665800000,56342,120,120,0.000000000
+Branch and Bound,uniform,12,tests/uniform/uniform_12_1.txt,3,SUCCESS,0.025700000,5412,120,120,0.000000000
+Nearest Neighbor,uniform,12,tests/uniform/uniform_12_1.txt,3,SUCCESS,0.005200000,66,120,120,0.000000000
+2-Opt,uniform,12,tests/uniform/uniform_12_1.txt,3,SUCCESS,0.002500000,54,120,120,0.000000000
+Brute Force,uniform,12,tests/uniform/uniform_12_1.txt,4,SUCCESS,616.422300000,479001600,120,120,0.000000000
+Held-Karp,uniform,12,tests/uniform/uniform_12_1.txt,4,SUCCESS,2.249900000,56342,120,120,0.000000000
+Branch and Bound,uniform,12,tests/uniform/uniform_12_1.txt,4,SUCCESS,0.033400000,5412,120,120,0.000000000
+Nearest Neighbor,uniform,12,tests/uniform/uniform_12_1.txt,4,SUCCESS,0.003900000,66,120,120,0.000000000
+2-Opt,uniform,12,tests/uniform/uniform_12_1.txt,4,SUCCESS,0.002500000,54,120,120,0.000000000
+Brute Force,uniform,12,tests/uniform/uniform_12_1.txt,5,SUCCESS,612.508200000,479001600,120,120,0.000000000
+Held-Karp,uniform,12,tests/uniform/uniform_12_1.txt,5,SUCCESS,2.111600000,56342,120,120,0.000000000
+Branch and Bound,uniform,12,tests/uniform/uniform_12_1.txt,5,SUCCESS,0.024200000,5412,120,120,0.000000000
+Nearest Neighbor,uniform,12,tests/uniform/uniform_12_1.txt,5,SUCCESS,0.003000000,66,120,120,0.000000000
+2-Opt,uniform,12,tests/uniform/uniform_12_1.txt,5,SUCCESS,0.001300000,54,120,120,0.000000000
+Branch and Bound,hard_bnb,12,tests/hard_bnb/hard_bnb_12_1.txt,1,SUCCESS,124.116000000,27635412,2532,2532,0.000000000
+Branch and Bound,hard_bnb,12,tests/hard_bnb/hard_bnb_12_1.txt,2,SUCCESS,123.690600000,27635412,2532,2532,0.000000000
+Branch and Bound,hard_bnb,12,tests/hard_bnb/hard_bnb_12_1.txt,3,SUCCESS,122.725900000,27635412,2532,2532,0.000000000
+Branch and Bound,hard_bnb,12,tests/hard_bnb/hard_bnb_12_1.txt,4,SUCCESS,126.491800000,27635412,2532,2532,0.000000000
+Branch and Bound,hard_bnb,12,tests/hard_bnb/hard_bnb_12_1.txt,5,SUCCESS,121.177100000,27635412,2532,2532,0.000000000
+Held-Karp,random,14,tests/random/random_14_1.txt,1,SUCCESS,6.940200000,319514,43238,43238,0.000000000
+Nearest Neighbor,random,14,tests/random/random_14_1.txt,1,SUCCESS,0.003700000,91,50910,43238,17.743651418
+2-Opt,random,14,tests/random/random_14_1.txt,1,SUCCESS,0.005000000,231,43238,43238,0.000000000
+Held-Karp,random,14,tests/random/random_14_2.txt,1,SUCCESS,5.585300000,319514,38848,38848,0.000000000
+Nearest Neighbor,random,14,tests/random/random_14_2.txt,1,SUCCESS,0.005600000,91,43694,38848,12.474258649
+2-Opt,random,14,tests/random/random_14_2.txt,1,SUCCESS,0.005600000,308,38848,38848,0.000000000
+Held-Karp,random,14,tests/random/random_14_3.txt,1,SUCCESS,5.761300000,319514,41284,41284,0.000000000
+Nearest Neighbor,random,14,tests/random/random_14_3.txt,1,SUCCESS,0.003800000,91,45664,41284,10.609437070
+2-Opt,random,14,tests/random/random_14_3.txt,1,SUCCESS,0.006300000,308,41284,41284,0.000000000
+Held-Karp,random,14,tests/random/random_14_4.txt,1,SUCCESS,6.297900000,319514,38396,38396,0.000000000
+Nearest Neighbor,random,14,tests/random/random_14_4.txt,1,SUCCESS,0.003200000,91,48144,38396,25.388061256
+2-Opt,random,14,tests/random/random_14_4.txt,1,SUCCESS,0.003000000,231,42026,38396,9.454109803
+Held-Karp,random,14,tests/random/random_14_5.txt,1,SUCCESS,5.922700000,319514,44678,44678,0.000000000
+Nearest Neighbor,random,14,tests/random/random_14_5.txt,1,SUCCESS,0.004200000,91,48758,44678,9.132011281
+2-Opt,random,14,tests/random/random_14_5.txt,1,SUCCESS,0.002800000,231,46716,44678,4.561529164
+Held-Karp,uniform,14,tests/uniform/uniform_14_1.txt,1,SUCCESS,4.525400000,319514,140,140,0.000000000
+Nearest Neighbor,uniform,14,tests/uniform/uniform_14_1.txt,1,SUCCESS,0.005400000,91,140,140,0.000000000
+2-Opt,uniform,14,tests/uniform/uniform_14_1.txt,1,SUCCESS,0.002400000,77,140,140,0.000000000
+Held-Karp,uniform,14,tests/uniform/uniform_14_1.txt,2,SUCCESS,5.276600000,319514,140,140,0.000000000
+Nearest Neighbor,uniform,14,tests/uniform/uniform_14_1.txt,2,SUCCESS,0.004700000,91,140,140,0.000000000
+2-Opt,uniform,14,tests/uniform/uniform_14_1.txt,2,SUCCESS,0.002700000,77,140,140,0.000000000
+Held-Karp,uniform,14,tests/uniform/uniform_14_1.txt,3,SUCCESS,4.723300000,319514,140,140,0.000000000
+Nearest Neighbor,uniform,14,tests/uniform/uniform_14_1.txt,3,SUCCESS,0.006900000,91,140,140,0.000000000
+2-Opt,uniform,14,tests/uniform/uniform_14_1.txt,3,SUCCESS,0.001500000,77,140,140,0.000000000
+Held-Karp,uniform,14,tests/uniform/uniform_14_1.txt,4,SUCCESS,5.213700000,319514,140,140,0.000000000
+Nearest Neighbor,uniform,14,tests/uniform/uniform_14_1.txt,4,SUCCESS,0.005600000,91,140,140,0.000000000
+2-Opt,uniform,14,tests/uniform/uniform_14_1.txt,4,SUCCESS,0.002300000,77,140,140,0.000000000
+Held-Karp,uniform,14,tests/uniform/uniform_14_1.txt,5,SUCCESS,4.788300000,319514,140,140,0.000000000
+Nearest Neighbor,uniform,14,tests/uniform/uniform_14_1.txt,5,SUCCESS,0.004900000,91,140,140,0.000000000
+2-Opt,uniform,14,tests/uniform/uniform_14_1.txt,5,SUCCESS,0.002300000,77,140,140,0.000000000
+Held-Karp,random,16,tests/random/random_16_1.txt,1,SUCCESS,30.702800000,1720350,43060,43060,0.000000000
+Nearest Neighbor,random,16,tests/random/random_16_1.txt,1,SUCCESS,0.006500000,120,45732,43060,6.205294937
+2-Opt,random,16,tests/random/random_16_1.txt,1,SUCCESS,0.005400000,416,43236,43060,0.408732002
+Held-Karp,random,16,tests/random/random_16_2.txt,1,SUCCESS,30.670200000,1720350,34846,34846,0.000000000
+Nearest Neighbor,random,16,tests/random/random_16_2.txt,1,SUCCESS,0.006200000,120,34846,34846,0.000000000
+2-Opt,random,16,tests/random/random_16_2.txt,1,SUCCESS,0.006200000,520,34846,34846,0.000000000
+Held-Karp,random,16,tests/random/random_16_3.txt,1,SUCCESS,29.233300000,1720350,40056,40056,0.000000000
+Nearest Neighbor,random,16,tests/random/random_16_3.txt,1,SUCCESS,0.008000000,120,52086,40056,30.032953865
+2-Opt,random,16,tests/random/random_16_3.txt,1,SUCCESS,0.006800000,312,46188,40056,15.308568005
+Held-Karp,random,16,tests/random/random_16_4.txt,1,SUCCESS,29.815700000,1720350,51334,51334,0.000000000
+Nearest Neighbor,random,16,tests/random/random_16_4.txt,1,SUCCESS,0.005700000,120,65150,51334,26.913936183
+2-Opt,random,16,tests/random/random_16_4.txt,1,SUCCESS,0.003900000,312,51334,51334,0.000000000
+Held-Karp,random,16,tests/random/random_16_5.txt,1,SUCCESS,29.703400000,1720350,47242,47242,0.000000000
+Nearest Neighbor,random,16,tests/random/random_16_5.txt,1,SUCCESS,0.010200000,120,52228,47242,10.554167901
+2-Opt,random,16,tests/random/random_16_5.txt,1,SUCCESS,0.009000000,416,47384,47242,0.300579992
+Held-Karp,uniform,16,tests/uniform/uniform_16_1.txt,1,SUCCESS,31.774600000,1720350,160,160,0.000000000
+Nearest Neighbor,uniform,16,tests/uniform/uniform_16_1.txt,1,SUCCESS,0.003800000,120,160,160,0.000000000
+2-Opt,uniform,16,tests/uniform/uniform_16_1.txt,1,SUCCESS,0.002100000,104,160,160,0.000000000
+Held-Karp,uniform,16,tests/uniform/uniform_16_1.txt,2,SUCCESS,25.097400000,1720350,160,160,0.000000000
+Nearest Neighbor,uniform,16,tests/uniform/uniform_16_1.txt,2,SUCCESS,0.005000000,120,160,160,0.000000000
+2-Opt,uniform,16,tests/uniform/uniform_16_1.txt,2,SUCCESS,0.002400000,104,160,160,0.000000000
+Held-Karp,uniform,16,tests/uniform/uniform_16_1.txt,3,SUCCESS,24.754300000,1720350,160,160,0.000000000
+Nearest Neighbor,uniform,16,tests/uniform/uniform_16_1.txt,3,SUCCESS,0.005100000,120,160,160,0.000000000
+2-Opt,uniform,16,tests/uniform/uniform_16_1.txt,3,SUCCESS,0.003900000,104,160,160,0.000000000
+Held-Karp,uniform,16,tests/uniform/uniform_16_1.txt,4,SUCCESS,24.969900000,1720350,160,160,0.000000000
+Nearest Neighbor,uniform,16,tests/uniform/uniform_16_1.txt,4,SUCCESS,0.008000000,120,160,160,0.000000000
+2-Opt,uniform,16,tests/uniform/uniform_16_1.txt,4,SUCCESS,0.002400000,104,160,160,0.000000000
+Held-Karp,uniform,16,tests/uniform/uniform_16_1.txt,5,SUCCESS,26.413400000,1720350,160,160,0.000000000
+Nearest Neighbor,uniform,16,tests/uniform/uniform_16_1.txt,5,SUCCESS,0.005500000,120,160,160,0.000000000
+2-Opt,uniform,16,tests/uniform/uniform_16_1.txt,5,SUCCESS,0.004400000,104,160,160,0.000000000
+Held-Karp,random,18,tests/random/random_18_1.txt,1,SUCCESS,158.829700000,8912930,45742,45742,0.000000000
+Nearest Neighbor,random,18,tests/random/random_18_1.txt,1,SUCCESS,0.008600000,153,45742,45742,0.000000000
+2-Opt,random,18,tests/random/random_18_1.txt,1,SUCCESS,0.009400000,405,52544,45742,14.870359844
+Held-Karp,random,18,tests/random/random_18_2.txt,1,SUCCESS,140.767200000,8912930,41224,41224,0.000000000
+Nearest Neighbor,random,18,tests/random/random_18_2.txt,1,SUCCESS,0.009500000,153,48686,41224,18.101106152
+2-Opt,random,18,tests/random/random_18_2.txt,1,SUCCESS,0.013300000,405,44468,41224,7.869202406
+Held-Karp,random,18,tests/random/random_18_3.txt,1,SUCCESS,163.338900000,8912930,47188,47188,0.000000000
+Nearest Neighbor,random,18,tests/random/random_18_3.txt,1,SUCCESS,0.007800000,153,52768,47188,11.825040264
+2-Opt,random,18,tests/random/random_18_3.txt,1,SUCCESS,0.009500000,405,47188,47188,0.000000000
+Held-Karp,random,18,tests/random/random_18_4.txt,1,SUCCESS,147.098400000,8912930,42138,42138,0.000000000
+Nearest Neighbor,random,18,tests/random/random_18_4.txt,1,SUCCESS,0.009100000,153,52616,42138,24.865916750
+2-Opt,random,18,tests/random/random_18_4.txt,1,SUCCESS,0.006100000,540,45452,42138,7.864635246
+Held-Karp,random,18,tests/random/random_18_5.txt,1,SUCCESS,151.464900000,8912930,38044,38044,0.000000000
+Nearest Neighbor,random,18,tests/random/random_18_5.txt,1,SUCCESS,0.010400000,153,46004,38044,20.923141625
+2-Opt,random,18,tests/random/random_18_5.txt,1,SUCCESS,0.005600000,405,38316,38044,0.714961623
+Held-Karp,uniform,18,tests/uniform/uniform_18_1.txt,1,SUCCESS,131.898500000,8912930,180,180,0.000000000
+Nearest Neighbor,uniform,18,tests/uniform/uniform_18_1.txt,1,SUCCESS,0.006900000,153,180,180,0.000000000
+2-Opt,uniform,18,tests/uniform/uniform_18_1.txt,1,SUCCESS,0.004000000,135,180,180,0.000000000
+Held-Karp,uniform,18,tests/uniform/uniform_18_1.txt,2,SUCCESS,135.630700000,8912930,180,180,0.000000000
+Nearest Neighbor,uniform,18,tests/uniform/uniform_18_1.txt,2,SUCCESS,0.009800000,153,180,180,0.000000000
+2-Opt,uniform,18,tests/uniform/uniform_18_1.txt,2,SUCCESS,0.005200000,135,180,180,0.000000000
+Held-Karp,uniform,18,tests/uniform/uniform_18_1.txt,3,SUCCESS,148.096200000,8912930,180,180,0.000000000
+Nearest Neighbor,uniform,18,tests/uniform/uniform_18_1.txt,3,SUCCESS,0.008700000,153,180,180,0.000000000
+2-Opt,uniform,18,tests/uniform/uniform_18_1.txt,3,SUCCESS,0.004200000,135,180,180,0.000000000
+Held-Karp,uniform,18,tests/uniform/uniform_18_1.txt,4,SUCCESS,125.923400000,8912930,180,180,0.000000000
+Nearest Neighbor,uniform,18,tests/uniform/uniform_18_1.txt,4,SUCCESS,0.008200000,153,180,180,0.000000000
+2-Opt,uniform,18,tests/uniform/uniform_18_1.txt,4,SUCCESS,0.005000000,135,180,180,0.000000000
+Held-Karp,uniform,18,tests/uniform/uniform_18_1.txt,5,SUCCESS,145.411200000,8912930,180,180,0.000000000
+Nearest Neighbor,uniform,18,tests/uniform/uniform_18_1.txt,5,SUCCESS,0.007400000,153,180,180,0.000000000
+2-Opt,uniform,18,tests/uniform/uniform_18_1.txt,5,SUCCESS,0.035100000,135,180,180,0.000000000
+Held-Karp,random,20,tests/random/random_20_1.txt,1,SUCCESS,782.432200000,44826662,48998,48998,0.000000000
+Nearest Neighbor,random,20,tests/random/random_20_1.txt,1,SUCCESS,0.018300000,190,54536,48998,11.302502143
+2-Opt,random,20,tests/random/random_20_1.txt,1,SUCCESS,0.013900000,680,50810,48998,3.698110127
+Held-Karp,random,20,tests/random/random_20_2.txt,1,SUCCESS,842.800400000,44826662,45422,45422,0.000000000
+Nearest Neighbor,random,20,tests/random/random_20_2.txt,1,SUCCESS,0.015900000,190,59936,45422,31.953678834
+2-Opt,random,20,tests/random/random_20_2.txt,1,SUCCESS,0.027800000,850,45422,45422,0.000000000
+Held-Karp,random,20,tests/random/random_20_3.txt,1,SUCCESS,846.961700000,44826662,50132,50132,0.000000000
+Nearest Neighbor,random,20,tests/random/random_20_3.txt,1,SUCCESS,0.015500000,190,54126,50132,7.966967207
+2-Opt,random,20,tests/random/random_20_3.txt,1,SUCCESS,0.015900000,850,50862,50132,1.456155749
+Held-Karp,random,20,tests/random/random_20_4.txt,1,SUCCESS,858.197600000,44826662,45866,45866,0.000000000
+Nearest Neighbor,random,20,tests/random/random_20_4.txt,1,SUCCESS,0.013000000,190,51668,45866,12.649893167
+2-Opt,random,20,tests/random/random_20_4.txt,1,SUCCESS,0.055100000,680,47344,45866,3.222430559
+Held-Karp,random,20,tests/random/random_20_5.txt,1,SUCCESS,845.569000000,44826662,53124,53124,0.000000000
+Nearest Neighbor,random,20,tests/random/random_20_5.txt,1,SUCCESS,0.016600000,190,67476,53124,27.016037949
+2-Opt,random,20,tests/random/random_20_5.txt,1,SUCCESS,0.295300000,850,53124,53124,0.000000000
+Held-Karp,uniform,20,tests/uniform/uniform_20_1.txt,1,SUCCESS,695.159100000,44826662,200,200,0.000000000
+Nearest Neighbor,uniform,20,tests/uniform/uniform_20_1.txt,1,SUCCESS,0.011200000,190,200,200,0.000000000
+2-Opt,uniform,20,tests/uniform/uniform_20_1.txt,1,SUCCESS,0.005800000,170,200,200,0.000000000
+Held-Karp,uniform,20,tests/uniform/uniform_20_1.txt,2,SUCCESS,762.708900000,44826662,200,200,0.000000000
+Nearest Neighbor,uniform,20,tests/uniform/uniform_20_1.txt,2,SUCCESS,0.010400000,190,200,200,0.000000000
+2-Opt,uniform,20,tests/uniform/uniform_20_1.txt,2,SUCCESS,0.029900000,170,200,200,0.000000000
+Held-Karp,uniform,20,tests/uniform/uniform_20_1.txt,3,SUCCESS,710.028800000,44826662,200,200,0.000000000
+Nearest Neighbor,uniform,20,tests/uniform/uniform_20_1.txt,3,SUCCESS,0.014400000,190,200,200,0.000000000
+2-Opt,uniform,20,tests/uniform/uniform_20_1.txt,3,SUCCESS,0.005500000,170,200,200,0.000000000
+Held-Karp,uniform,20,tests/uniform/uniform_20_1.txt,4,SUCCESS,694.380800000,44826662,200,200,0.000000000
+Nearest Neighbor,uniform,20,tests/uniform/uniform_20_1.txt,4,SUCCESS,0.011700000,190,200,200,0.000000000
+2-Opt,uniform,20,tests/uniform/uniform_20_1.txt,4,SUCCESS,0.034300000,170,200,200,0.000000000
+Held-Karp,uniform,20,tests/uniform/uniform_20_1.txt,5,SUCCESS,699.334500000,44826662,200,200,0.000000000
+Nearest Neighbor,uniform,20,tests/uniform/uniform_20_1.txt,5,SUCCESS,0.013800000,190,200,200,0.000000000
+2-Opt,uniform,20,tests/uniform/uniform_20_1.txt,5,SUCCESS,0.004200000,170,200,200,0.000000000
+Nearest Neighbor,random,50,tests/random/random_50_1.txt,1,SUCCESS,0.048700000,1225,84098,,
+2-Opt,random,50,tests/random/random_50_1.txt,1,SUCCESS,0.073300000,4700,76852,,
+Nearest Neighbor,random,50,tests/random/random_50_2.txt,1,SUCCESS,0.019900000,1225,83748,,
+2-Opt,random,50,tests/random/random_50_2.txt,1,SUCCESS,0.045800000,4700,75718,,
+Nearest Neighbor,random,50,tests/random/random_50_3.txt,1,SUCCESS,0.029500000,1225,87718,,
+2-Opt,random,50,tests/random/random_50_3.txt,1,SUCCESS,0.040700000,4700,74258,,
+Nearest Neighbor,random,50,tests/random/random_50_4.txt,1,SUCCESS,0.021400000,1225,81208,,
+2-Opt,random,50,tests/random/random_50_4.txt,1,SUCCESS,0.048300000,5875,72524,,
+Nearest Neighbor,random,50,tests/random/random_50_5.txt,1,SUCCESS,0.014000000,1225,85530,,
+2-Opt,random,50,tests/random/random_50_5.txt,1,SUCCESS,0.027200000,5875,83786,,
+Nearest Neighbor,uniform,50,tests/uniform/uniform_50_1.txt,1,SUCCESS,0.016000000,1225,500,500,0.000000000
+2-Opt,uniform,50,tests/uniform/uniform_50_1.txt,1,SUCCESS,0.006800000,1175,500,500,0.000000000
+Nearest Neighbor,uniform,50,tests/uniform/uniform_50_1.txt,2,SUCCESS,0.013100000,1225,500,500,0.000000000
+2-Opt,uniform,50,tests/uniform/uniform_50_1.txt,2,SUCCESS,0.010200000,1175,500,500,0.000000000
+Nearest Neighbor,uniform,50,tests/uniform/uniform_50_1.txt,3,SUCCESS,0.012100000,1225,500,500,0.000000000
+2-Opt,uniform,50,tests/uniform/uniform_50_1.txt,3,SUCCESS,0.009500000,1175,500,500,0.000000000
+Nearest Neighbor,uniform,50,tests/uniform/uniform_50_1.txt,4,SUCCESS,0.012900000,1225,500,500,0.000000000
+2-Opt,uniform,50,tests/uniform/uniform_50_1.txt,4,SUCCESS,0.009800000,1175,500,500,0.000000000
+Nearest Neighbor,uniform,50,tests/uniform/uniform_50_1.txt,5,SUCCESS,0.012700000,1225,500,500,0.000000000
+2-Opt,uniform,50,tests/uniform/uniform_50_1.txt,5,SUCCESS,0.010500000,1175,500,500,0.000000000
+Nearest Neighbor,random,100,tests/random/random_100_1.txt,1,SUCCESS,0.058800000,4950,108412,,
+2-Opt,random,100,tests/random/random_100_1.txt,1,SUCCESS,0.223600000,33950,104732,,
+Nearest Neighbor,random,100,tests/random/random_100_2.txt,1,SUCCESS,0.056100000,4950,123516,,
+2-Opt,random,100,tests/random/random_100_2.txt,1,SUCCESS,0.201400000,29100,112196,,
+Nearest Neighbor,random,100,tests/random/random_100_3.txt,1,SUCCESS,0.062400000,4950,117050,,
+2-Opt,random,100,tests/random/random_100_3.txt,1,SUCCESS,0.151400000,24250,108324,,
+Nearest Neighbor,random,100,tests/random/random_100_4.txt,1,SUCCESS,0.056500000,4950,105256,,
+2-Opt,random,100,tests/random/random_100_4.txt,1,SUCCESS,0.153100000,19400,100750,,
+Nearest Neighbor,random,100,tests/random/random_100_5.txt,1,SUCCESS,0.055400000,4950,116804,,
+2-Opt,random,100,tests/random/random_100_5.txt,1,SUCCESS,0.216900000,33950,100168,,
+Nearest Neighbor,uniform,100,tests/uniform/uniform_100_1.txt,1,SUCCESS,0.038100000,4950,1000,1000,0.000000000
+2-Opt,uniform,100,tests/uniform/uniform_100_1.txt,1,SUCCESS,0.030500000,4850,1000,1000,0.000000000
+Nearest Neighbor,uniform,100,tests/uniform/uniform_100_1.txt,2,SUCCESS,0.036400000,4950,1000,1000,0.000000000
+2-Opt,uniform,100,tests/uniform/uniform_100_1.txt,2,SUCCESS,0.046500000,4850,1000,1000,0.000000000
+Nearest Neighbor,uniform,100,tests/uniform/uniform_100_1.txt,3,SUCCESS,0.036600000,4950,1000,1000,0.000000000
+2-Opt,uniform,100,tests/uniform/uniform_100_1.txt,3,SUCCESS,0.030900000,4850,1000,1000,0.000000000
+Nearest Neighbor,uniform,100,tests/uniform/uniform_100_1.txt,4,SUCCESS,0.033200000,4950,1000,1000,0.000000000
+2-Opt,uniform,100,tests/uniform/uniform_100_1.txt,4,SUCCESS,0.029900000,4850,1000,1000,0.000000000
+Nearest Neighbor,uniform,100,tests/uniform/uniform_100_1.txt,5,SUCCESS,0.032700000,4950,1000,1000,0.000000000
+2-Opt,uniform,100,tests/uniform/uniform_100_1.txt,5,SUCCESS,0.045000000,4850,1000,1000,0.000000000
+Nearest Neighbor,random,200,tests/random/random_200_1.txt,1,SUCCESS,0.170600000,19900,184844,,
+2-Opt,random,200,tests/random/random_200_1.txt,1,SUCCESS,0.773700000,157600,156100,,
+Nearest Neighbor,random,200,tests/random/random_200_2.txt,1,SUCCESS,0.171000000,19900,166526,,
+2-Opt,random,200,tests/random/random_200_2.txt,1,SUCCESS,0.476100000,137900,151246,,
+Nearest Neighbor,random,200,tests/random/random_200_3.txt,1,SUCCESS,0.184900000,19900,169810,,
+2-Opt,random,200,tests/random/random_200_3.txt,1,SUCCESS,0.411500000,118200,144072,,
+Nearest Neighbor,random,200,tests/random/random_200_4.txt,1,SUCCESS,0.312400000,19900,173000,,
+2-Opt,random,200,tests/random/random_200_4.txt,1,SUCCESS,0.702200000,98500,151004,,
+Nearest Neighbor,random,200,tests/random/random_200_5.txt,1,SUCCESS,0.179500000,19900,159674,,
+2-Opt,random,200,tests/random/random_200_5.txt,1,SUCCESS,0.662300000,118200,156164,,
+Nearest Neighbor,uniform,200,tests/uniform/uniform_200_1.txt,1,SUCCESS,0.118500000,19900,2000,2000,0.000000000
+2-Opt,uniform,200,tests/uniform/uniform_200_1.txt,1,SUCCESS,0.109900000,19700,2000,2000,0.000000000
+Nearest Neighbor,uniform,200,tests/uniform/uniform_200_1.txt,2,SUCCESS,0.111600000,19900,2000,2000,0.000000000
+2-Opt,uniform,200,tests/uniform/uniform_200_1.txt,2,SUCCESS,0.113200000,19700,2000,2000,0.000000000
+Nearest Neighbor,uniform,200,tests/uniform/uniform_200_1.txt,3,SUCCESS,0.113100000,19900,2000,2000,0.000000000
+2-Opt,uniform,200,tests/uniform/uniform_200_1.txt,3,SUCCESS,0.124000000,19700,2000,2000,0.000000000
+Nearest Neighbor,uniform,200,tests/uniform/uniform_200_1.txt,4,SUCCESS,0.113400000,19900,2000,2000,0.000000000
+2-Opt,uniform,200,tests/uniform/uniform_200_1.txt,4,SUCCESS,0.144400000,19700,2000,2000,0.000000000
+Nearest Neighbor,uniform,200,tests/uniform/uniform_200_1.txt,5,SUCCESS,0.111900000,19900,2000,2000,0.000000000
+2-Opt,uniform,200,tests/uniform/uniform_200_1.txt,5,SUCCESS,0.114000000,19700,2000,2000,0.000000000
+Nearest Neighbor,random,300,tests/random/random_300_1.txt,1,SUCCESS,0.429000000,44850,219416,,
+2-Opt,random,300,tests/random/random_300_1.txt,1,SUCCESS,1.874700000,356400,187110,,
+Nearest Neighbor,random,300,tests/random/random_300_2.txt,1,SUCCESS,0.289700000,44850,196176,,
+2-Opt,random,300,tests/random/random_300_2.txt,1,SUCCESS,1.409600000,311850,177600,,
+Nearest Neighbor,random,300,tests/random/random_300_3.txt,1,SUCCESS,0.313000000,44850,205236,,
+2-Opt,random,300,tests/random/random_300_3.txt,1,SUCCESS,0.927200000,267300,190634,,
+Nearest Neighbor,random,300,tests/random/random_300_4.txt,1,SUCCESS,0.313100000,44850,218414,,
+2-Opt,random,300,tests/random/random_300_4.txt,1,SUCCESS,1.105900000,267300,192562,,
+Nearest Neighbor,random,300,tests/random/random_300_5.txt,1,SUCCESS,0.316800000,44850,210272,,
+2-Opt,random,300,tests/random/random_300_5.txt,1,SUCCESS,1.443600000,400950,178520,,
+Nearest Neighbor,uniform,300,tests/uniform/uniform_300_1.txt,1,SUCCESS,0.251900000,44850,3000,3000,0.000000000
+2-Opt,uniform,300,tests/uniform/uniform_300_1.txt,1,SUCCESS,0.252000000,44550,3000,3000,0.000000000
+Nearest Neighbor,uniform,300,tests/uniform/uniform_300_1.txt,2,SUCCESS,0.243900000,44850,3000,3000,0.000000000
+2-Opt,uniform,300,tests/uniform/uniform_300_1.txt,2,SUCCESS,0.249900000,44550,3000,3000,0.000000000
+Nearest Neighbor,uniform,300,tests/uniform/uniform_300_1.txt,3,SUCCESS,0.261600000,44850,3000,3000,0.000000000
+2-Opt,uniform,300,tests/uniform/uniform_300_1.txt,3,SUCCESS,0.261400000,44550,3000,3000,0.000000000
+Nearest Neighbor,uniform,300,tests/uniform/uniform_300_1.txt,4,SUCCESS,0.244400000,44850,3000,3000,0.000000000
+2-Opt,uniform,300,tests/uniform/uniform_300_1.txt,4,SUCCESS,0.261600000,44550,3000,3000,0.000000000
+Nearest Neighbor,uniform,300,tests/uniform/uniform_300_1.txt,5,SUCCESS,0.240000000,44850,3000,3000,0.000000000
+2-Opt,uniform,300,tests/uniform/uniform_300_1.txt,5,SUCCESS,0.248800000,44550,3000,3000,0.000000000
+Nearest Neighbor,random,500,tests/random/random_500_1.txt,1,SUCCESS,0.868100000,124750,257416,,
+2-Opt,random,500,tests/random/random_500_1.txt,1,SUCCESS,3.145900000,869750,236358,,
+Nearest Neighbor,random,500,tests/random/random_500_2.txt,1,SUCCESS,0.503100000,124750,255818,,
+2-Opt,random,500,tests/random/random_500_2.txt,1,SUCCESS,2.824100000,869750,235662,,
+Nearest Neighbor,random,500,tests/random/random_500_3.txt,1,SUCCESS,0.666700000,124750,254134,,
+2-Opt,random,500,tests/random/random_500_3.txt,1,SUCCESS,3.634400000,994000,230782,,
+Nearest Neighbor,random,500,tests/random/random_500_4.txt,1,SUCCESS,0.599300000,124750,257736,,
+2-Opt,random,500,tests/random/random_500_4.txt,1,SUCCESS,2.746600000,869750,237840,,
+Nearest Neighbor,random,500,tests/random/random_500_5.txt,1,SUCCESS,0.563800000,124750,257896,,
+2-Opt,random,500,tests/random/random_500_5.txt,1,SUCCESS,3.038100000,869750,232012,,
+Nearest Neighbor,uniform,500,tests/uniform/uniform_500_1.txt,1,SUCCESS,0.671200000,124750,5000,5000,0.000000000
+2-Opt,uniform,500,tests/uniform/uniform_500_1.txt,1,SUCCESS,0.437300000,124250,5000,5000,0.000000000
+Nearest Neighbor,uniform,500,tests/uniform/uniform_500_1.txt,2,SUCCESS,0.312200000,124750,5000,5000,0.000000000
+2-Opt,uniform,500,tests/uniform/uniform_500_1.txt,2,SUCCESS,0.378000000,124250,5000,5000,0.000000000
+Nearest Neighbor,uniform,500,tests/uniform/uniform_500_1.txt,3,SUCCESS,0.310500000,124750,5000,5000,0.000000000
+2-Opt,uniform,500,tests/uniform/uniform_500_1.txt,3,SUCCESS,0.500400000,124250,5000,5000,0.000000000
+Nearest Neighbor,uniform,500,tests/uniform/uniform_500_1.txt,4,SUCCESS,0.453900000,124750,5000,5000,0.000000000
+2-Opt,uniform,500,tests/uniform/uniform_500_1.txt,4,SUCCESS,0.705900000,124250,5000,5000,0.000000000
+Nearest Neighbor,uniform,500,tests/uniform/uniform_500_1.txt,5,SUCCESS,0.315100000,124750,5000,5000,0.000000000
+2-Opt,uniform,500,tests/uniform/uniform_500_1.txt,5,SUCCESS,0.378500000,124250,5000,5000,0.000000000
+Nearest Neighbor,random,700,tests/random/random_700_1.txt,1,SUCCESS,1.980400000,244650,301406,,
+2-Opt,random,700,tests/random/random_700_1.txt,1,SUCCESS,6.503000000,1707650,277148,,
+Nearest Neighbor,random,700,tests/random/random_700_2.txt,1,SUCCESS,2.059900000,244650,318702,,
+2-Opt,random,700,tests/random/random_700_2.txt,1,SUCCESS,6.550200000,1707650,279710,,
+Nearest Neighbor,random,700,tests/random/random_700_3.txt,1,SUCCESS,1.139200000,244650,311768,,
+2-Opt,random,700,tests/random/random_700_3.txt,1,SUCCESS,8.044700000,1951600,272248,,
+Nearest Neighbor,random,700,tests/random/random_700_4.txt,1,SUCCESS,1.653400000,244650,306868,,
+2-Opt,random,700,tests/random/random_700_4.txt,1,SUCCESS,9.244400000,1707650,269476,,
+Nearest Neighbor,random,700,tests/random/random_700_5.txt,1,SUCCESS,1.837300000,244650,309982,,
+2-Opt,random,700,tests/random/random_700_5.txt,1,SUCCESS,8.492500000,1951600,277364,,
+Nearest Neighbor,uniform,700,tests/uniform/uniform_700_1.txt,1,SUCCESS,0.992700000,244650,7000,7000,0.000000000
+2-Opt,uniform,700,tests/uniform/uniform_700_1.txt,1,SUCCESS,1.599300000,243950,7000,7000,0.000000000
+Nearest Neighbor,uniform,700,tests/uniform/uniform_700_1.txt,2,SUCCESS,0.677700000,244650,7000,7000,0.000000000
+2-Opt,uniform,700,tests/uniform/uniform_700_1.txt,2,SUCCESS,1.572500000,243950,7000,7000,0.000000000
+Nearest Neighbor,uniform,700,tests/uniform/uniform_700_1.txt,3,SUCCESS,1.267700000,244650,7000,7000,0.000000000
+2-Opt,uniform,700,tests/uniform/uniform_700_1.txt,3,SUCCESS,1.556600000,243950,7000,7000,0.000000000
+Nearest Neighbor,uniform,700,tests/uniform/uniform_700_1.txt,4,SUCCESS,1.284000000,244650,7000,7000,0.000000000
+2-Opt,uniform,700,tests/uniform/uniform_700_1.txt,4,SUCCESS,1.545300000,243950,7000,7000,0.000000000
+Nearest Neighbor,uniform,700,tests/uniform/uniform_700_1.txt,5,SUCCESS,1.273100000,244650,7000,7000,0.000000000
+2-Opt,uniform,700,tests/uniform/uniform_700_1.txt,5,SUCCESS,1.478500000,243950,7000,7000,0.000000000
+Nearest Neighbor,random,1000,tests/random/random_1000_1.txt,1,SUCCESS,2.527700000,499500,374962,,
+2-Opt,random,1000,tests/random/random_1000_1.txt,1,SUCCESS,21.357500000,4985000,337276,,
+Nearest Neighbor,random,1000,tests/random/random_1000_2.txt,1,SUCCESS,2.236200000,499500,375326,,
+2-Opt,random,1000,tests/random/random_1000_2.txt,1,SUCCESS,14.542300000,3489500,336636,,
+Nearest Neighbor,random,1000,tests/random/random_1000_3.txt,1,SUCCESS,2.299300000,499500,365950,,
+2-Opt,random,1000,tests/random/random_1000_3.txt,1,SUCCESS,17.055900000,3489500,327754,,
+Nearest Neighbor,random,1000,tests/random/random_1000_4.txt,1,SUCCESS,2.096000000,499500,363796,,
+2-Opt,random,1000,tests/random/random_1000_4.txt,1,SUCCESS,14.909300000,3489500,333006,,
+Nearest Neighbor,random,1000,tests/random/random_1000_5.txt,1,SUCCESS,2.288300000,499500,357482,,
+2-Opt,random,1000,tests/random/random_1000_5.txt,1,SUCCESS,19.310500000,4486500,321718,,
+Nearest Neighbor,uniform,1000,tests/uniform/uniform_1000_1.txt,1,SUCCESS,1.846100000,499500,10000,10000,0.000000000
+2-Opt,uniform,1000,tests/uniform/uniform_1000_1.txt,1,SUCCESS,2.497800000,498500,10000,10000,0.000000000
+Nearest Neighbor,uniform,1000,tests/uniform/uniform_1000_1.txt,2,SUCCESS,1.302600000,499500,10000,10000,0.000000000
+2-Opt,uniform,1000,tests/uniform/uniform_1000_1.txt,2,SUCCESS,1.882900000,498500,10000,10000,0.000000000
+Nearest Neighbor,uniform,1000,tests/uniform/uniform_1000_1.txt,3,SUCCESS,1.588000000,499500,10000,10000,0.000000000
+2-Opt,uniform,1000,tests/uniform/uniform_1000_1.txt,3,SUCCESS,2.824600000,498500,10000,10000,0.000000000
+Nearest Neighbor,uniform,1000,tests/uniform/uniform_1000_1.txt,4,SUCCESS,1.363200000,499500,10000,10000,0.000000000
+2-Opt,uniform,1000,tests/uniform/uniform_1000_1.txt,4,SUCCESS,1.965900000,498500,10000,10000,0.000000000
+Nearest Neighbor,uniform,1000,tests/uniform/uniform_1000_1.txt,5,SUCCESS,1.859600000,499500,10000,10000,0.000000000
+2-Opt,uniform,1000,tests/uniform/uniform_1000_1.txt,5,SUCCESS,2.306400000,498500,10000,10000,0.000000000
