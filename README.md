@@ -89,14 +89,20 @@ Bộ dữ liệu gồm 140 file, trong đó có 130 file hợp lệ và 10 file 
 
 | Loại dữ liệu | Số file | Mục đích |
 | --- | ---: | --- |
-| Random | 95 | Khảo sát dữ liệu ngẫu nhiên sử dụng khoảng cách Manhattan |
-| Uniform | 19 | Khảo sát dữ liệu đồng nhất, thuận lợi cho nhánh cận và 2-opt |
+| Random | 95 | Khảo sát dữ liệu ngẫu nhiên |
+| Uniform | 19 | Khảo sát trường hợp thuận lợi |
 | Hard BnB | 12 | Khảo sát trường hợp bất lợi của nhánh cận |
 | Known | 4 | Kiểm thử với đáp án biết trước |
-| Invalid | 10 | Kiểm tra khả năng phát hiện và xử lý lỗi |
+| Invalid | 10 | Kiểm tra khả năng xử lý lỗi |
 | **Tổng cộng** | **140** | |
 
-Hard BnB là dữ liệu bất lợi được thiết kế có chủ đích, không khẳng định là trường hợp xấu nhất tuyệt đối.
+- **Random:** Sinh tọa độ ngẫu nhiên trong khoảng từ 0 đến 10000, sử dụng khoảng cách Manhattan để tính ma trận khoảng cách.
+- **Uniform:** Khoảng cách giữa các thành phố khác nhau đều bằng 10, chi phí tối ưu bằng `10 × n`. Đại diện cho trường hợp thuận lợi của nhánh cận và 2-opt.
+- **Hard BnB:** Chia thành phố thành hai nhóm, trọng số trong nhóm từ 1 đến 10, giữa hai nhóm từ 1000 đến 2000, nhằm làm giảm hiệu quả cắt nhánh. Đây là trường hợp bất lợi, không khẳng định là trường hợp xấu nhất tuyệt đối.
+- **Known:** Các bộ dữ liệu nhỏ có chi phí tối ưu biết trước, dùng để kiểm tra tính đúng đắn của giải thuật.
+- **Invalid:** Dữ liệu không hợp lệ như kích thước sai, trọng số âm, thiếu hoặc thừa phần tử, ma trận không đối xứng, dữ liệu không phải số và file rỗng.
+
+Random, Uniform và Hard BnB được sử dụng để thực nghiệm và vẽ biểu đồ. Known và Invalid chỉ phục vụ kiểm thử.
 
 ### 5.2. Kích thước dữ liệu
 
