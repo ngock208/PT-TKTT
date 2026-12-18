@@ -464,19 +464,28 @@ Không cần chạy lại toàn bộ thực nghiệm nếu mã nguồn giải th
 | Đơn vị thời gian | ms |
 | Seed | 42 |
 
-## 13. Thông tin nhóm thực hiện
+## 13. Thông tin nhóm thực hiện và phân công công việc
 
 - Môn học: Phân tích và thiết kế thuật toán.
 - Đề 2: Bài toán người bán hàng (TSP).
 - Giảng viên hướng dẫn: Dương Thái Bảo.
-- Thành viên 1: Dương Khánh Ngọc - 2551010151.
-- Thành viên 2: Lê Bảo Thy - 2551010227.
-- Thành viên 3: Đào Thị Diễm Phúc - 2551010179.
+
+| STT | Họ và tên | MSSV | Công việc phụ trách |
+|---|---|---|---|
+| 1 | Đào Thị Diễm Phúc | 2551010179 | Thiết kế và hiện thực giải thuật, xây dựng mã giả, viết báo cáo và thiết kế slide. |
+| 2 | Dương Khánh Ngọc | 2551010151 | Thiết kế và hiện thực giải thuật, xây dựng mã giả, viết báo cáo và thuyết trình. |
+| 3 | Lê Bảo Thy | 2551010227 | Xây dựng bộ sinh dữ liệu kiểm thử, phát triển Web, xử lý và trực quan hóa kết quả thực nghiệm. |
+
+Các thành viên cùng phối hợp kiểm tra chương trình, đánh giá kết quả thực nghiệm và hoàn thiện bài tiểu luận.
 
 ## 14. Tài liệu tham khảo
 
 - Giáo trình môn Phân tích và thiết kế thuật toán.
 - C++ Reference: https://en.cppreference.com/
 - Chart.js: https://www.chartjs.org/docs/
+- Nilsson, C., Heuristics for the Traveling Salesman Problem. Technical Report, January 2003.
+- A. Levitin – Introduction to the Design and Analysis of Algorithms.
+- T. H. Cormen và cộng sự – Introduction to Algorithms.
+- J. Kleinberg và É. Tardos – Algorithm Design.
 
 Số liệu thực nghiệm chính thức được nhóm trực tiếp đo trên máy tính của nhóm.
