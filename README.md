@@ -57,8 +57,19 @@ Cấu trúc thư mục:
 ```text
 TIEULUANOFF/
 ├── Source/
-│   ├── Các file .cpp và .h
-│   ├── Các file dự án Visual Studio
+│   ├── 2OPT.cpp
+│   ├── BranchBound.cpp
+│   ├── BruteForce.cpp
+│   ├── HeldKarp.cpp
+│   ├── KiemThuThuatToan.cpp
+│   ├── KiemTraDuLieu.cpp
+│   ├── NearestNeighbor.cpp
+│   ├── SinhDuLieu.cpp
+│   ├── ThucNghiem.cpp
+│   ├── TieuLuan.cpp
+│   ├── TSP.h
+│   ├── TIEULUANOFF.vcxproj
+│   └── TIEULUANOFF.vcxproj.filters
 │   ├── tests/
 │   │   ├── random/
 │   │   ├── uniform/
@@ -82,7 +93,8 @@ TIEULUANOFF/
 │   ├── Hamiltonian_Flights.cpp/
 │   ├── LeetCode_847.cpp/
 │   └── LeetCode_943.cpp/
-└── README.md
+├── README.md
+└── TIEULUANOFF.slnx
 ```
 
 ## 5. Bộ dữ liệu
