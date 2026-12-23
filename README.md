@@ -448,17 +448,13 @@ Không cần chạy lại toàn bộ thực nghiệm nếu mã nguồn giải th
 
 ## 11. Hạn chế
 
-- Chỉ hỗ trợ TSP đối xứng với trọng số nguyên không âm.
-- Các giải thuật chính xác bị giới hạn kích thước.
-- Nhánh cận có thể vượt giới hạn thời gian.
-- Nearest Neighbor và 2-opt không đảm bảo tìm được tối ưu.
-- 2-opt khởi tạo hành trình tuần tự, không sử dụng kết quả của Nearest Neighbor.
-- Chưa xác định được tối ưu của dữ liệu Random kích thước lớn.
-- Hard BnB chưa được chứng minh là trường hợp xấu nhất tuyệt đối.
-- Chưa xây dựng bộ dữ liệu xấu nhất riêng cho 2-opt.
-- Chi phí tối ưu biết trước được áp dụng cho các bộ test chuẩn chưa bị thay đổi.
-- Thời gian thực thi phụ thuộc vào cấu hình máy và môi trường chạy.
-
+- Các giải thuật chính xác như Brute Force, Held–Karp và Branch and Bound bị giới hạn về kích thước dữ liệu do chi phí thời gian hoặc bộ nhớ tăng nhanh.
+- Nearest Neighbor và 2-Opt có khả năng xử lý dữ liệu kích thước lớn nhưng không đảm bảo tìm được lời giải tối ưu toàn cục.
+- Branch and Bound có thể vượt quá giới hạn thời gian thực thi đối với những bộ dữ liệu bất lợi.
+- Chương trình chỉ xét bài toán TSP đối xứng với ma trận khoảng cách hợp lệ.
+- Bộ dữ liệu thực nghiệm chủ yếu được sinh tự động, chưa phản ánh đầy đủ các điều kiện giao thông trong thực tế.
+- Thời gian thực thi có thể dao động giữa các lần chạy do cấu hình phần cứng, hệ điều hành và các tiến trình nền.
+  
 ## 12. Môi trường thực nghiệm
 
 | Thông số | Thông tin |
@@ -484,9 +480,9 @@ Không cần chạy lại toàn bộ thực nghiệm nếu mã nguồn giải th
 
 | STT | Họ và tên | MSSV | Công việc phụ trách |
 |---|---|---|---|
-| 1 | Đào Thị Diễm Phúc | 2551010179 | Thiết kế và hiện thực giải thuật, xây dựng mã giả, viết báo cáo và thiết kế slide. |
-| 2 | Dương Khánh Ngọc | 2551010151 | Thiết kế và hiện thực giải thuật, xây dựng mã giả, viết báo cáo và thuyết trình. |
-| 3 | Lê Bảo Thy | 2551010227 | Xây dựng bộ sinh dữ liệu kiểm thử, phát triển Web, xử lý và trực quan hóa kết quả thực nghiệm. |
+| 1 | Đào Thị Diễm Phúc | 2551010179 | Thiết kế và hiện thực giải thuật, xây dựng mã giả, viết báo cáo và thuyết trình. |
+| 2 | Dương Khánh Ngọc | 2551010151 | Thiết kế và hiện thực giải thuật, xây dựng mã giả, viết báo cáo và thiết kế slide. |
+| 3 | Lê Bảo Thy | 2551010227 | Xây dựng bộ sinh dữ liệu kiểm thử, phát triển Web, xử lý, trực quan hóa kết quả thực nghiệm và làm video. |
 
 Các thành viên cùng phối hợp kiểm tra chương trình, đánh giá kết quả thực nghiệm và hoàn thiện bài tiểu luận.
 
